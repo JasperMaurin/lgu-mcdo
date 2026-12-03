@@ -111,6 +111,54 @@
     "file": "assets/Mailyn Quiblat-BEfGhdTW.jpg",
     "src": "resources/Images/Mailyn Quiblat.jpg"
   },
+  "resources/Images/Mangrove Planting/1.png": {
+    "file": "assets/1-CnJ85nli.png",
+    "src": "resources/Images/Mangrove Planting/1.png"
+  },
+  "resources/Images/Mangrove Planting/10.png": {
+    "file": "assets/10-4jmPYoO0.png",
+    "src": "resources/Images/Mangrove Planting/10.png"
+  },
+  "resources/Images/Mangrove Planting/11.png": {
+    "file": "assets/11-C-cAfJdI.png",
+    "src": "resources/Images/Mangrove Planting/11.png"
+  },
+  "resources/Images/Mangrove Planting/12.png": {
+    "file": "assets/12-3ZWPdVDg.png",
+    "src": "resources/Images/Mangrove Planting/12.png"
+  },
+  "resources/Images/Mangrove Planting/2.png": {
+    "file": "assets/2-D_NxavMK.png",
+    "src": "resources/Images/Mangrove Planting/2.png"
+  },
+  "resources/Images/Mangrove Planting/3.png": {
+    "file": "assets/3-D4yWewDB.png",
+    "src": "resources/Images/Mangrove Planting/3.png"
+  },
+  "resources/Images/Mangrove Planting/4.png": {
+    "file": "assets/4-CGUsnGd_.png",
+    "src": "resources/Images/Mangrove Planting/4.png"
+  },
+  "resources/Images/Mangrove Planting/5.png": {
+    "file": "assets/5-Drh__xR4.png",
+    "src": "resources/Images/Mangrove Planting/5.png"
+  },
+  "resources/Images/Mangrove Planting/6.png": {
+    "file": "assets/6-xEbebIH8.png",
+    "src": "resources/Images/Mangrove Planting/6.png"
+  },
+  "resources/Images/Mangrove Planting/7.png": {
+    "file": "assets/7-D1aEUH2-.png",
+    "src": "resources/Images/Mangrove Planting/7.png"
+  },
+  "resources/Images/Mangrove Planting/8.png": {
+    "file": "assets/8-9q0Wd-o3.png",
+    "src": "resources/Images/Mangrove Planting/8.png"
+  },
+  "resources/Images/Mangrove Planting/9.png": {
+    "file": "assets/9-D9eE5ZFi.png",
+    "src": "resources/Images/Mangrove Planting/9.png"
+  },
   "resources/Images/Monitoring/1.jpg": {
     "file": "assets/1-qTaViRxX.jpg",
     "src": "resources/Images/Monitoring/1.jpg"
@@ -150,6 +198,98 @@
   "resources/Images/Oath-Taking Ceremony/5.png": {
     "file": "assets/5-BS8Hbkhy.png",
     "src": "resources/Images/Oath-Taking Ceremony/5.png"
+  },
+  "resources/Images/Occ Seminar/1.png": {
+    "file": "assets/1-BOjHnQAZ.png",
+    "src": "resources/Images/Occ Seminar/1.png"
+  },
+  "resources/Images/Occ Seminar/10.png": {
+    "file": "assets/10-DIysPlTR.png",
+    "src": "resources/Images/Occ Seminar/10.png"
+  },
+  "resources/Images/Occ Seminar/11.png": {
+    "file": "assets/11-Bgyv6y23.png",
+    "src": "resources/Images/Occ Seminar/11.png"
+  },
+  "resources/Images/Occ Seminar/12.png": {
+    "file": "assets/12-BQNrH3uR.png",
+    "src": "resources/Images/Occ Seminar/12.png"
+  },
+  "resources/Images/Occ Seminar/2.png": {
+    "file": "assets/2-BC7pLW4R.png",
+    "src": "resources/Images/Occ Seminar/2.png"
+  },
+  "resources/Images/Occ Seminar/3.png": {
+    "file": "assets/3-BzusghKj.png",
+    "src": "resources/Images/Occ Seminar/3.png"
+  },
+  "resources/Images/Occ Seminar/4.png": {
+    "file": "assets/4-CP3U0fgq.png",
+    "src": "resources/Images/Occ Seminar/4.png"
+  },
+  "resources/Images/Occ Seminar/5.png": {
+    "file": "assets/5-BeUZWRTd.png",
+    "src": "resources/Images/Occ Seminar/5.png"
+  },
+  "resources/Images/Occ Seminar/6.png": {
+    "file": "assets/6-Cv209Fto.png",
+    "src": "resources/Images/Occ Seminar/6.png"
+  },
+  "resources/Images/Occ Seminar/7.png": {
+    "file": "assets/7-D2S8TooO.png",
+    "src": "resources/Images/Occ Seminar/7.png"
+  },
+  "resources/Images/Occ Seminar/8.png": {
+    "file": "assets/8-Bp_nOaKK.png",
+    "src": "resources/Images/Occ Seminar/8.png"
+  },
+  "resources/Images/Occ Seminar/9.png": {
+    "file": "assets/9-tYAlOTr4.png",
+    "src": "resources/Images/Occ Seminar/9.png"
+  },
+  "resources/Images/Opening Salvo/01.jpg": {
+    "file": "assets/01-Beg6f_yb.jpg",
+    "src": "resources/Images/Opening Salvo/01.jpg"
+  },
+  "resources/Images/Opening Salvo/02.jpg": {
+    "file": "assets/02-DavYydZa.jpg",
+    "src": "resources/Images/Opening Salvo/02.jpg"
+  },
+  "resources/Images/Opening Salvo/03.jpg": {
+    "file": "assets/03-Cyu3j64N.jpg",
+    "src": "resources/Images/Opening Salvo/03.jpg"
+  },
+  "resources/Images/Opening Salvo/04.jpg": {
+    "file": "assets/04-DH_XGq6s.jpg",
+    "src": "resources/Images/Opening Salvo/04.jpg"
+  },
+  "resources/Images/Opening Salvo/05.jpg": {
+    "file": "assets/05-C_i6bCwo.jpg",
+    "src": "resources/Images/Opening Salvo/05.jpg"
+  },
+  "resources/Images/Opening Salvo/06.jpg": {
+    "file": "assets/06-Ciy1x_Bk.jpg",
+    "src": "resources/Images/Opening Salvo/06.jpg"
+  },
+  "resources/Images/Opening Salvo/07.jpg": {
+    "file": "assets/07-C07ttvj-.jpg",
+    "src": "resources/Images/Opening Salvo/07.jpg"
+  },
+  "resources/Images/Opening Salvo/08.jpg": {
+    "file": "assets/08-CbfnyjyF.jpg",
+    "src": "resources/Images/Opening Salvo/08.jpg"
+  },
+  "resources/Images/Opening Salvo/09.jpg": {
+    "file": "assets/09-DF2jCSPL.jpg",
+    "src": "resources/Images/Opening Salvo/09.jpg"
+  },
+  "resources/Images/Opening Salvo/10.jpg": {
+    "file": "assets/10-DRpyDH4Z.jpg",
+    "src": "resources/Images/Opening Salvo/10.jpg"
+  },
+  "resources/Images/Opening Salvo/11.jpg": {
+    "file": "assets/11-DyIcJC6D.jpg",
+    "src": "resources/Images/Opening Salvo/11.jpg"
   },
   "resources/Images/PRS/5.jpg": {
     "file": "assets/5-DfAgKUdW.jpg",
@@ -260,17 +400,17 @@
     "src": "resources/Images/sketch/balay.jpg"
   },
   "resources/css/app.css": {
-    "file": "assets/app-ChrwfBEF.css",
+    "file": "assets/app-C7rLlT4V.css",
     "src": "resources/css/app.css",
     "isEntry": true
   },
   "resources/js/app.jsx": {
-    "file": "assets/app-BJD-3wgG.js",
+    "file": "assets/app-DblSUDDj.js",
     "name": "app",
     "src": "resources/js/app.jsx",
     "isEntry": true,
     "css": [
-      "assets/app-ChrwfBEF.css"
+      "assets/app-C7rLlT4V.css"
     ],
     "assets": [
       "assets/Vox-CpwE0YD8.jpg",
@@ -311,6 +451,41 @@
       "assets/ProtectNature_Emblem-DP4UgalF.png",
       "assets/balay-BbXnFj-o.jpg",
       "assets/Opol_Branding_Logo-DikDwrd5.png",
+      "assets/1-CnJ85nli.png",
+      "assets/2-D_NxavMK.png",
+      "assets/3-D4yWewDB.png",
+      "assets/4-CGUsnGd_.png",
+      "assets/5-Drh__xR4.png",
+      "assets/6-xEbebIH8.png",
+      "assets/7-D1aEUH2-.png",
+      "assets/8-9q0Wd-o3.png",
+      "assets/9-D9eE5ZFi.png",
+      "assets/10-4jmPYoO0.png",
+      "assets/11-C-cAfJdI.png",
+      "assets/12-3ZWPdVDg.png",
+      "assets/1-BOjHnQAZ.png",
+      "assets/2-BC7pLW4R.png",
+      "assets/3-BzusghKj.png",
+      "assets/4-CP3U0fgq.png",
+      "assets/5-BeUZWRTd.png",
+      "assets/6-Cv209Fto.png",
+      "assets/7-D2S8TooO.png",
+      "assets/8-Bp_nOaKK.png",
+      "assets/9-tYAlOTr4.png",
+      "assets/10-DIysPlTR.png",
+      "assets/11-Bgyv6y23.png",
+      "assets/12-BQNrH3uR.png",
+      "assets/01-Beg6f_yb.jpg",
+      "assets/02-DavYydZa.jpg",
+      "assets/03-Cyu3j64N.jpg",
+      "assets/04-DH_XGq6s.jpg",
+      "assets/05-C_i6bCwo.jpg",
+      "assets/06-Ciy1x_Bk.jpg",
+      "assets/07-C07ttvj-.jpg",
+      "assets/08-CbfnyjyF.jpg",
+      "assets/09-DF2jCSPL.jpg",
+      "assets/10-DRpyDH4Z.jpg",
+      "assets/11-DyIcJC6D.jpg",
       "assets/e-Q0w6s2fV.jpg",
       "assets/q-Dazshv_I.jpg",
       "assets/r-BhHCCEf6.jpg",

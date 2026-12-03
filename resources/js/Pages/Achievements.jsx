@@ -86,6 +86,42 @@ const TIMELINE_HIGHLIGHTS = [
         accent: 'emerald',
         badgeColor: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800',
     },
+    {
+        id: 'cooperative-orientation-tingkulan',
+        date: 'October 25, 2026',
+        title: 'Cooperative Orientation-Seminar',
+        venue: 'Sitio Tingkulan, Bagocboc',
+        category: 'Formation & Training',
+        accent: 'indigo',
+        badgeColor: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800',
+    },
+    {
+        id: 'opemco-adopt-a-school-awang',
+        date: 'October 27, 2026',
+        title: 'OPEMCO Adopt-A-School Activity',
+        venue: 'Awang Elementary School',
+        category: 'Civic & Community Outreach',
+        accent: 'red',
+        badgeColor: 'bg-red-100 text-red-800 dark:bg-red-950/70 dark:text-red-300 border-red-200 dark:border-red-800',
+    },
+    {
+        id: 'coop-month-2026-culmination-benchmarking',
+        date: 'October 28, 2026',
+        title: 'Co-op Month Culmination & Benchmarking',
+        venue: 'Gingoog City & Claveria',
+        category: 'Formation & Training',
+        accent: 'indigo',
+        badgeColor: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800',
+    },
+    {
+        id: 'pcdc-mo-5th-regular-meeting',
+        date: 'November 20, 2026',
+        title: 'PCDC-MO 5th Regular Meeting',
+        venue: 'Bongloy Hall, Villanueva',
+        category: 'Council Governance',
+        accent: 'blue',
+        badgeColor: 'bg-blue-100 text-blue-800 dark:bg-blue-950/70 dark:text-blue-300 border-blue-200 dark:border-blue-800',
+    },
 ];
 
 export default function Achievements() {
@@ -122,7 +158,7 @@ export default function Achievements() {
                             </span>
                         </div>
 
-                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-8 gap-4">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                             {TIMELINE_HIGHLIGHTS.map((item, idx) => (
                                 <a
                                     key={idx}

@@ -1,3 +1,39 @@
+// PCDC-MO 5th Regular Meeting Photos (November 20, 2026)
+import pcdc1 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/920963393_122132690037463045_5133675323025745857_n.jpg';
+import pcdc2 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/920831862_122132666511463045_4937423204911822301_n.jpg';
+import pcdc3 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/923972893_122132666577463045_1226773519430796877_n.jpg';
+import pcdc4 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/925276000_122132666541463045_388012198316744273_n.jpg';
+
+// Cooperative Month 2026 Culmination & Benchmarking Photos (October 28, 2026)
+import culminate1 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870306403_122126421771463045_3977143628986025847_n.jpg';
+import culminate2 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867463232_122126422113463045_4289295283903206893_n.jpg';
+import culminate3 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/869370723_122126422023463045_4831557042967766723_n.jpg';
+import culminate4 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867765845_122126422371463045_3592249780730471883_n.jpg';
+import culminate5 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867852755_122126421747463045_1761164190059529010_n.jpg';
+import culminate6 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/876711403_122126421777463045_2861167147159014626_n.jpg';
+import culminate7 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/869477240_122126422167463045_191265860453954411_n.jpg';
+import culminate8 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870146675_122126422257463045_4058090797961247936_n.jpg';
+import culminate9 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/869477247_122126421765463045_152898404142778744_n.jpg';
+import culminate10 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870530743_122126422017463045_1463702642671236941_n.jpg';
+import culminate11 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870669523_122126421951463045_5635440813449345343_n.jpg';
+import culminate12 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870854735_122126422359463045_7258682316697574906_n.jpg';
+
+// OPEMCO Adopt-A-School Activity Photos (October 27, 2026)
+import opemco1 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/868058965_122125861935463045_2284291708636825083_n.jpg';
+import opemco2 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867796821_122125862019463045_3238629620660024733_n.jpg';
+import opemco3 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867380729_122125862103463045_839553460528309389_n.jpg';
+import opemco4 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/866254558_122125862067463045_1025909481043612140_n.jpg';
+import opemco5 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867412189_122125862013463045_1284294766281891296_n.jpg';
+import opemco6 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/866081397_122125862253463045_9089545305997874977_n.jpg';
+import opemco7 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867975640_122125861995463045_3473644339312558436_n.jpg';
+
+// Cooperative Orientation-Seminar Photos (October 25, 2026)
+import coopOrient1 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/1.jpg';
+import coopOrient2 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/861693471_122125602621463045_938102877512096585_n.jpg';
+import coopOrient3 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/864479159_122125602597463045_827265974109845670_n.jpg';
+import coopOrient4 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/865774933_122125602741463045_5989716556185135914_n.jpg';
+import coopOrient5 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/867749316_122125602603463045_7811613409229438410_n.jpg';
+
 // Mangrove Planting Photos (October 17, 2026)
 import mangrove1 from '../../Images/Mangrove Planting/1.png';
 import mangrove2 from '../../Images/Mangrove Planting/2.png';
@@ -84,6 +120,182 @@ export const ACHIEVEMENTS_CATEGORIES = [
 ];
 
 export const ACHIEVEMENTS_DATA = [
+    {
+        id: 'pcdc-mo-5th-regular-meeting',
+        slug: 'pcdc-mo-5th-regular-meeting',
+        title: 'Provincial Cooperative Development Council – Misamis Oriental (PCDC-MO) 5th Regular Meeting',
+        tagline: 'Strengthening partnerships, sharing insights, and advancing sustainable cooperative development across Misamis Oriental.',
+        category: 'Provincial Council Governance',
+        categoryKey: 'governance',
+        badge: 'Provincial Council',
+        accent: 'blue',
+        accentColor: 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 border-blue-200 dark:border-blue-900',
+        date: 'November 20, 2026',
+        periodLabel: 'Provincial Council Meeting',
+        venue: 'Bongloy Hall, Municipal Hall, Villanueva, Misamis Oriental',
+        leadAgency: 'PCDC Misamis Oriental - MCDO Opol - LGU Opol - LGU Villanueva',
+        featured: true,
+        executiveSummary: 'The Municipal Cooperative Development Office (MCDO) of LGU-Opol actively participated in the Provincial Cooperative Development Council – Misamis Oriental (PCDC-MO) 5th Regular Meeting held on November 20, 2026, at Bongloy Hall, Municipal Hall, Villanueva, Misamis Oriental. The meeting strengthened inter-municipal partnerships, facilitated knowledge exchange, and reaffirmed the shared commitment to advancing sustainable cooperative development across the province.',
+        localCaption: {
+            headline: '𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥 (𝐏𝐂𝐃𝐂-𝐌𝐎) 5th Regular Meeting',
+            body: 'The 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐎𝐟𝐟𝐢𝐜𝐞 (𝐌𝐂𝐃𝐎) of 𝐋𝐆𝐔-𝐎𝐩𝐨𝐥 actively participated in the 𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥 (𝐏𝐂𝐃𝐂-𝐌𝐎) 5th Regular Meeting held on November 20, 2026, at 𝐁𝐨𝐧𝐠𝐥𝐨𝐲 𝐇𝐚𝐥𝐥, 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐇𝐚𝐥𝐥, 𝐕𝐢𝐥𝐥𝐚𝐧𝐮𝐞𝐯𝐚, 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥.\n\nThe MCDO extends its heartfelt gratitude to 𝐇𝐨𝐧. 𝐉𝐚𝐲𝐟𝐫𝐚𝐧𝐜𝐢𝐬 𝐃. 𝐁𝐚𝐠𝐨, 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐌𝐚𝐲𝐨𝐫, and 𝐀𝐭𝐭𝐲. 𝐊𝐞𝐧𝐧𝐞𝐭𝐡 𝐌. 𝐊𝐞𝐦𝐩𝐢𝐬, 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐀𝐝𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐚𝐭𝐨𝐫 / 𝐌𝐂𝐃𝐂 𝐂𝐡𝐚𝐢𝐫𝐩𝐞𝐫𝐬𝐨𝐧, for their continued support and commitment to the initiatives and programs of the LGU-Opol Municipal Cooperative Development Office.',
+            quote: 'The meeting provided an opportunity to strengthen partnerships, share insights, and reaffirm the commitment to advancing sustainable cooperative development across the province.',
+        },
+        highlights: [
+            'Represented LGU-Opol at the 5th Regular Meeting of PCDC-MO on November 20, 2026 at Bongloy Hall, Villanueva',
+            'Supported by Municipal Mayor Hon. Jayfrancis D. Bago and Municipal Administrator / MCDC Chairperson Atty. Kenneth M. Kempis',
+            'Strengthened inter-LGU coordination among MCDOs, CCDOs, MCDC/CCDC Chairs, and cooperative stakeholders',
+            'Reaffirmed provincial alignment on sustainable cooperative development programs across Misamis Oriental',
+        ],
+        stats: [
+            { label: 'Meeting Date', value: 'Nov 20, 2026' },
+            { label: 'Council Body', value: 'PCDC-MO 5th' },
+            { label: 'Host Venue', value: 'Villanueva, Mis. Or.' },
+            { label: 'Documented Photos', value: '4 Official' },
+        ],
+        coverImage: pcdc1,
+        gallery: [
+            { src: pcdc1, title: 'PCDC-MO 5th Regular Meeting Assembly', caption: 'MCDOs, CCDOs, MCDC/CCDC Chairpersons, and cooperative stakeholders gathered at Bongloy Hall, Municipal Hall, Villanueva.' },
+            { src: pcdc2, title: 'Token of Appreciation to LGU-Villanueva', caption: 'Presenting a Certificate of Appreciation to LGU-Villanueva for hosting the PCDC-MO 5th Regular Meeting.' },
+            { src: pcdc3, title: 'Provincial Cooperative Program Presentation', caption: 'Facilitator presenting updates and cooperative development metrics to council officers.' },
+            { src: pcdc4, title: 'Inter-Municipal Council Deliberations', caption: 'Provincial cooperative leaders engaging in collaborative discussions on cooperative governance and support.' },
+        ],
+    },
+    {
+        id: 'coop-month-2026-culmination-benchmarking',
+        slug: 'coop-month-2026-culmination-benchmarking',
+        title: 'Cooperative Month 2026 Culmination cum Experiential Learning & Benchmarking Activity',
+        tagline: 'Fostering stronger cooperatives, empowering communities, and building a more progressive Opol through cooperation and shared learning.',
+        category: 'Experiential Learning & Benchmarking',
+        categoryKey: 'formation',
+        badge: 'Cooperative Month Culmination',
+        accent: 'indigo',
+        accentColor: 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-900',
+        date: 'October 28, 2026',
+        periodLabel: 'Cooperative Month 2026',
+        venue: 'Gingoog City & Claveria, Misamis Oriental',
+        leadAgency: 'MCDO Opol - LGU Opol - CCDO Gingoog City - CDA - Alayon MPC - Doalanara',
+        featured: true,
+        executiveSummary: 'In celebration of Cooperative Month 2026, the Municipal Cooperative Development Office (MCDO) of LGU Opol conducted the 2026 Cooperative Month Culmination cum Experiential Learning and Benchmarking Activity on October 28, 2026, in Gingoog City and Claveria, Misamis Oriental. Cooperative officers and representatives learned best practices, management strategies, and successful enterprise initiatives from Alayon Multi-Purpose Cooperative and Doalanara, strengthening governance, operations, financial management, and community service delivery.',
+        localCaption: {
+            headline: '𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘',
+            body: 'In celebration of 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐌𝐨𝐧𝐭𝐡 𝟐𝟎𝟐𝟔, the Municipal Cooperative Development Office (MCDO) of the Local Government Unit of Opol conducted the 𝟐𝟎𝟐𝟔 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐌𝐨𝐧𝐭𝐡 𝐂𝐮𝐥𝐦𝐢𝐧𝐚𝐭𝐢𝐨𝐧 𝐜𝐮𝐦 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐭𝐢𝐚𝐥 𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐁𝐞𝐧𝐜𝐡𝐦𝐚𝐫𝐤𝐢𝐧𝐠 𝐀𝐜𝐭𝐢𝐯𝐢𝐭𝐲 on October 28, 2026, in Gingoog City and Claveria, Misamis Oriental.\n\nThe activity provided cooperative officers and representatives with valuable opportunities to learn from the best practices, management strategies, and successful initiatives of established cooperatives.\n\nHeartfelt gratitude to 𝐉𝐮𝐝𝐞 𝐐𝐮𝐢𝐝𝐞𝐭 (CDS II–CCDO), 𝐋𝐢𝐧𝐝𝐲 𝐕𝐚𝐥𝐝𝐞𝐯𝐢𝐥𝐥𝐚 (CCDO Designate, Gingoog City), 𝐌𝐬. 𝐌𝐚𝐥𝐨𝐮 𝐀𝐯𝐞𝐧𝐭𝐮𝐫𝐚𝐝𝐨 (CDA), resource speaker 𝐉𝐨𝐯𝐢𝐞 𝐔. 𝐁𝐚𝐥𝐚𝐰𝐚𝐠, and host partners 𝐀𝐥𝐚𝐲𝐨𝐧 𝐌𝐮𝐥𝐭𝐢-𝐏𝐮𝐫𝐩𝐨𝐬𝐞 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 and 𝐃𝐨𝐚𝐥𝐚𝐧𝐚𝐫𝐚.',
+            quote: 'Together, let us continue fostering stronger cooperatives, empowering communities, and building a more progressive Opol through cooperation and shared learning.',
+        },
+        highlights: [
+            'Conducted on October 28, 2026 across Gingoog City and Claveria, Misamis Oriental as the Cooperative Month 2026 culmination',
+            'Benchmarked governance, financial management, and enterprise operations with Alayon Multi-Purpose Cooperative and Doalanara',
+            'Technical insights shared by Jude Quidet (CDS II–CCDO), Lindy Valdevilla (CCDO Designate, Gingoog City), Ms. Malou Aventurado (CDA), and Jovie U. Balawag',
+            'Explored locally produced cooperative goods, handicrafts, and value-added agricultural enterprises for replication in Opol',
+        ],
+        stats: [
+            { label: 'Activity Date', value: 'Oct 28, 2026' },
+            { label: 'Destinations', value: 'Gingoog & Claveria' },
+            { label: 'Host Partners', value: 'Alayon MPC & Doalanara' },
+            { label: 'Documented Photos', value: '12 Official' },
+        ],
+        coverImage: culminate1,
+        gallery: [
+            { src: culminate1, title: 'Opol MCDC Delegation at Alayon Youth Center - Training Hub', caption: 'Cooperative officers and MCDO Opol representatives gathered at Alayon Multi-Purpose Cooperative in Pangasihan, Gingoog City.' },
+            { src: culminate2, title: 'Benchmarking Visit at Doalanara, Claveria', caption: 'Opol cooperative leaders displaying the Cooperative Month 2026 banner during their experiential learning visit at Doalanara.' },
+            { src: culminate3, title: 'Courtesy Call & Exchange at Gingoog City CCDO', caption: 'MCDO Opol delegation with Gingoog City Cooperative Development Office partners.' },
+            { src: culminate4, title: 'Welcome Remarks by Jude Quidet (CDS II–CCDO)', caption: 'Jude Quidet introducing the cooperative profile and development milestones of Gingoog City.' },
+            { src: culminate5, title: 'Guidance & Insights by Ms. Malou Aventurado (CDA)', caption: 'Ms. Malou Aventurado sharing regulatory perspectives and cooperative sustainability principles.' },
+            { src: culminate6, title: 'Best Practices Lecture by Jovie U. Balawag', caption: 'Resource speaker Jovie U. Balawag presenting Alayon MPC’s operational model and community programs.' },
+            { src: culminate7, title: 'Interactive Open Forum & Knowledge Sharing', caption: 'Opol MCDC members engaging with host facilitators on cooperative governance and member services.' },
+            { src: culminate8, title: 'Consultative Exchange Among Cooperative Leaders', caption: 'Delegates discussing practical strategies for strengthening local cooperative operations.' },
+            { src: culminate9, title: 'Locally Crafted Soft Brooms Enterprise Showcase', caption: 'Presenting handcrafted brooms produced by host cooperative members as a livelihood model.' },
+            { src: culminate10, title: 'Cooperative Coffee & Baked Delicacies Display', caption: 'Locally branded Kapeng Lumad Pure Arabica and CocoBites cookies showcased at the cooperative store.' },
+            { src: culminate11, title: 'Value-Added Coconut & Peanut Products', caption: 'Showcasing Coco Power Bars, Instant Latik, and Peanut Goodies developed through cooperative enterprise.' },
+            { src: culminate12, title: 'Pasalubong & Handicraft Center Tour', caption: 'Opol delegates visiting the cooperative’s retail and craft hub with Gingoog City hosts.' },
+        ],
+    },
+    {
+        id: 'opemco-adopt-a-school-awang',
+        slug: 'opemco-adopt-a-school-awang',
+        title: 'OPEMCO Adopt-A-School Activity: School Supply Giving',
+        tagline: 'Sharing School Supplies, Building Brighter Futures! ✨',
+        category: 'Community Outreach & Education',
+        categoryKey: 'civic',
+        badge: 'Community Outreach',
+        accent: 'red',
+        accentColor: 'text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-950/60 border-red-200 dark:border-red-900',
+        date: 'October 27, 2026',
+        periodLabel: 'Adopt-A-School Outreach',
+        venue: 'Awang Elementary School, Opol, Misamis Oriental',
+        leadAgency: 'Opol Employees Multi-Purpose Cooperative (OPEMCO) - MCDO Opol - LGU Opol',
+        featured: true,
+        executiveSummary: 'On October 27, 2026, the Opol Employees Multi-Purpose Cooperative (OPEMCO), in partnership with MCDO Opol, conducted its Adopt-A-School Activity: School Supply Giving at Awang Elementary School during school hours. Through this outreach initiative, learners received essential school supplies and encouragement to pursue their dreams—reflecting the cooperative commitment to community care and youth education.',
+        localCaption: {
+            headline: '𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘: 𝐒𝐂𝐇𝐎𝐎𝐋 𝐒𝐔𝐏𝐏𝐋𝐘 𝐆𝐈𝐕𝐈𝐍𝐆',
+            body: 'OPEMCO is spreading kindness and supporting young learners through its 𝐀𝐝𝐨𝐩𝐭-𝐀-𝐒𝐜𝐡𝐨𝐨𝐥 𝐀𝐜𝐭𝐢𝐯𝐢𝐭𝐲! Together, let’s help provide school supplies and inspire children to pursue their dreams. 🌟\n\n📅 𝐃𝐚𝐭𝐞: 𝐎𝐜𝐭𝐨𝐛𝐞𝐫 𝟐𝟕, 𝟐𝟎𝟐𝟔 (𝐓𝐮𝐞𝐬𝐝𝐚𝐲)\n🕒 𝐓𝐢𝐦𝐞: 𝐃𝐮𝐫𝐢𝐧𝐠 𝐒𝐜𝐡𝐨𝐨𝐥 𝐇𝐨𝐮𝐫𝐬\n📍 𝐕𝐞𝐧𝐮𝐞: 𝐀𝐰𝐚𝐧𝐠 𝐄𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐫𝐲 𝐒𝐜𝐡𝐨𝐨𝐥\n\nThrough this simple act of generosity, we aim to bring smiles to our learners and help build a brighter future for the next generation. ❤️📚',
+            quote: 'Sharing School Supplies, Building Brighter Futures! ✨',
+        },
+        highlights: [
+            'Conducted on Tuesday, October 27, 2026 during school hours at Awang Elementary School',
+            'Distributed school supply kits and refreshments to young elementary learners',
+            'Spearheaded by the Opol Employees Multi-Purpose Cooperative (OPEMCO) in solidarity with MCDO Opol',
+            'Embodied the 7th Cooperative Principle: Concern for Community by investing in youth education',
+        ],
+        stats: [
+            { label: 'Activity Date', value: 'Oct 27, 2026' },
+            { label: 'Lead Cooperative', value: 'OPEMCO' },
+            { label: 'School Partner', value: 'Awang Elem. School' },
+            { label: 'Documented Photos', value: '7 Official' },
+        ],
+        coverImage: opemco1,
+        gallery: [
+            { src: opemco1, title: 'Distribution of School Supply Kits & Snacks', caption: 'Learners at Awang Elementary School lining up to receive school supply packs and snacks from OPEMCO.' },
+            { src: opemco2, title: 'Awang Elementary School Covered Court Assembly', caption: 'Students gathered before the stage with OPEMCO officers and school personnel during the Adopt-A-School program.' },
+            { src: opemco3, title: 'Opol Employees Multi-Purpose Cooperative Team', caption: 'OPEMCO representative in official cooperative attire leading the outreach activity.' },
+            { src: opemco4, title: 'Smiling Learners of Awang Elementary School', caption: 'Young students seated together in high spirits as the school supply giving program gets underway.' },
+            { src: opemco5, title: 'Full School Turnout & Program Briefing', caption: 'Elementary learners listening attentively during the opening remarks and turnover of educational supplies.' },
+            { src: opemco6, title: 'Engaged Young Learners', caption: 'Students eagerly participating in the Adopt-A-School outreach session.' },
+            { src: opemco7, title: 'Joyful Moments with the Students', caption: 'Smiles and excitement from young learners during the community outreach.' },
+        ],
+    },
+    {
+        id: 'cooperative-orientation-tingkulan',
+        slug: 'cooperative-orientation-tingkulan',
+        title: 'Cooperative Orientation-Seminar for Tingkulan Coconut Farmers Association',
+        tagline: 'Pag-andam sa asosasyon nga mahimong lig-on ug malungtarong kooperatiba alang sa kauswagan sa mga mag-uuma sa lubi ug sa komunidad.',
+        category: 'Cooperative Formation & Training',
+        categoryKey: 'formation',
+        badge: 'Cooperative Formation',
+        accent: 'indigo',
+        accentColor: 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-900',
+        date: 'October 25, 2026',
+        periodLabel: 'Orientation-Seminar',
+        venue: 'Sitio Tingkulan, Barangay Bagocboc, Opol, Misamis Oriental',
+        leadAgency: 'MCDO Opol - LGU Opol - Tingkulan Coconut Farmers Association',
+        featured: true,
+        executiveSummary: 'On October 25, 2026, the Municipal Cooperative Development Office (MCDO) of LGU Opol conducted a Cooperative Orientation-Seminar for the Tingkulan Coconut Farmers Association at Sitio Tingkulan, Barangay Bagocboc, Opol, Misamis Oriental. The initiative aimed to equip members with foundational knowledge on cooperative principles, member benefits, and the step-by-step process of organizing and registering a cooperative—preparing the association to grow into a strong and sustainable cooperative for the advancement of coconut farmers and the local community.',
+        localCaption: {
+            headline: 'Cooperative Orientation-Seminar | Oktubre 25, 2026',
+            body: 'Niadtong 𝐎𝐤𝐭𝐮𝐛𝐫𝐞 𝟐𝟓, 𝟐𝟎𝟐𝟔, ang 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐎𝐟𝐟𝐢𝐜𝐞 (𝐌𝐂𝐃𝐎) 𝐬𝐚 𝐋𝐆𝐔 𝐎𝐩𝐨𝐥 nagpahigayon og 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫 alang sa Tingkulan Coconut Farmers Association sa Sitio Tingkulan, Barangay Bagocboc, Opol, Misamis Oriental.\n\nAng kalihokan nagtumong sa paghatag og kahibalo bahin sa mga prinsipyo, benepisyo, ug proseso sa pagtukod ug pagparehistro sa kooperatiba, isip lakang sa pag-andam sa asosasyon nga mahimong lig-on ug malungtarong kooperatiba alang sa kauswagan sa mga mag-uuma sa lubi ug sa komunidad.',
+            quote: 'Isip lakang sa pag-andam sa asosasyon nga mahimong lig-on ug malungtarong kooperatiba alang sa kauswagan sa mga mag-uuma sa lubi ug sa komunidad.',
+        },
+        highlights: [
+            'Conducted on October 25, 2026 at the Tingkulan Meeting Hall in Sitio Tingkulan, Barangay Bagocboc, Opol',
+            'Educated members of the Tingkulan Coconut Farmers Association on core cooperative principles and values',
+            'Detailed the socio-economic benefits and statutory process of organizing and registering a cooperative',
+            'Prepared upland coconut farmers to transition into a resilient, sustainable agricultural cooperative',
+        ],
+        stats: [
+            { label: 'Seminar Date', value: 'Oct 25, 2026' },
+            { label: 'Beneficiary Group', value: 'Tingkulan Farmers' },
+            { label: 'Location', value: 'Brgy. Bagocboc' },
+            { label: 'Documented Photos', value: '5 Official' },
+        ],
+        coverImage: coopOrient2,
+        gallery: [
+            { src: coopOrient2, title: 'Tingkulan Coconut Farmers Association Assembly', caption: 'Association members gathered at the Tingkulan Meeting Hall in Sitio Tingkulan, Barangay Bagocboc during the open orientation dialogue.' },
+            { src: coopOrient1, title: 'Cooperative Principles & Formation Lecture', caption: 'MCDO Opol facilitator presenting the fundamentals, benefits, and registration requirements of cooperatives.' },
+            { src: coopOrient5, title: 'Community Turnout at Sitio Tingkulan', caption: 'Coconut farmers and community members actively listening to the orientation session on sustainable cooperative building.' },
+            { src: coopOrient3, title: 'Participant Registration & Attendance', caption: 'Members signing the attendance sheet and engaging with MCDO staff during the seminar.' },
+            { src: coopOrient4, title: 'Documentation & Grassroots Engagement', caption: 'Farmers of Sitio Tingkulan participating in discussions toward establishing a strong agricultural cooperative.' },
+        ],
+    },
     {
         id: 'mangrove-planting',
         slug: 'mangrove-planting',
@@ -448,8 +660,8 @@ export const ACHIEVEMENTS_DATA = [
 ];
 
 export const ACHIEVEMENTS_METRICS = {
-    totalMilestones: 8,
-    totalPhotos: 61,
+    totalMilestones: 12,
+    totalPhotos: 89,
     barangaysCovered: 14,
     cooperativesEngaged: '15+ Partners',
     complianceRating: '100% Tracked',
