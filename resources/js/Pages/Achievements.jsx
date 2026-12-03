@@ -122,6 +122,15 @@ const TIMELINE_HIGHLIGHTS = [
         accent: 'blue',
         badgeColor: 'bg-blue-100 text-blue-800 dark:bg-blue-950/70 dark:text-blue-300 border-blue-200 dark:border-blue-800',
     },
+    {
+        id: 'moral-values-reorientation-program',
+        date: 'December 2026',
+        title: 'Moral Values Reorientation Program (MVRP)',
+        venue: 'MCDO Office, Opol',
+        category: 'Formation & Training',
+        accent: 'indigo',
+        badgeColor: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800',
+    },
 ];
 
 export default function Achievements() {

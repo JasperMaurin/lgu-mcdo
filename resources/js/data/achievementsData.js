@@ -1,3 +1,10 @@
+// Moral Values Reorientation Program (MVRP) Photos (December 2026)
+import mvrp42 from '../../Images/Moral Values/42.png';
+import mvrp43 from '../../Images/Moral Values/43.png';
+import mvrp44 from '../../Images/Moral Values/44.png';
+import mvrp45 from '../../Images/Moral Values/45.png';
+import mvrp46 from '../../Images/Moral Values/46.png';
+
 // PCDC-MO 5th Regular Meeting Photos (November 20, 2026)
 import pcdc1 from '../../Images/PCDC Misamis Oriental/920963393_122132690037463045_5133675323025745857_n.jpg';
 import pcdc2 from '../../Images/PCDC Misamis Oriental/920831862_122132666511463045_4937423204911822301_n.jpg';
@@ -120,6 +127,48 @@ export const ACHIEVEMENTS_CATEGORIES = [
 ];
 
 export const ACHIEVEMENTS_DATA = [
+    {
+        id: 'moral-values-reorientation-program',
+        slug: 'moral-values-reorientation-program',
+        title: 'Moral Values Reorientation Program (MVRP)',
+        tagline: 'Padayon sa pagkat-on ug pag-aplikar sa maayong mga mithi sa adlaw-adlaw nga kinabuhi! 🤝',
+        category: 'Values Formation & Ethics',
+        categoryKey: 'formation',
+        badge: 'Values Formation',
+        accent: 'indigo',
+        accentColor: 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-900',
+        date: 'December 2026',
+        periodLabel: 'Staff Values Formation',
+        venue: 'MCDO Office, Municipal Hall, Opol, Misamis Oriental',
+        leadAgency: 'MCDO Opol - LGU Opol - Office of the Municipal Mayor',
+        featured: true,
+        executiveSummary: 'The Municipal Cooperative Development Office (MCDO) of LGU Opol conducted a meaningful Moral Values Reorientation Program (MVRP) session facilitated by Ms. Ligaya E. Bahian, with the steadfast support of Municipal Mayor Atty. Jayfrancis D. Bago. The session equipped MCDO personnel with renewed insights, inspiration, and practical lessons on good conduct, fairness, and continuous personal and professional growth in public service.',
+        localCaption: {
+            headline: '𝐌𝐎𝐑𝐀𝐋 𝐕𝐀𝐋𝐔𝐄𝐒 𝐑𝐄𝐎𝐑𝐈𝐄𝐍𝐓𝐀𝐓𝐈𝐎𝐍 𝐏𝐑𝐎𝐆𝐑𝐀𝐌 (𝐌𝐕𝐑𝐏)',
+            body: 'Usa na usab ka makahuluganon nga MVRP session nga naghatag kanato og bag-ong kahibalo, inspirasyon, ug bililhong leksyon bahin sa maayong pamatasan, fairness, ug pagpalambo sa atong kaugalingon. ✨\n\nDako ang among pagpasalamat kang 𝐌𝐬. 𝐋𝐢𝐠𝐚𝐲𝐚 𝐄. 𝐁𝐚𝐡𝐢𝐚𝐧, ang among facilitator, sa pagpaambit sa iyang kahibalo, ug sa atong 𝐌𝐚𝐲𝐨𝐫, 𝐀𝐭𝐭𝐲. 𝐉𝐚𝐲𝐟𝐫𝐚𝐧𝐜𝐢𝐬 𝐃. 𝐁𝐚𝐠𝐨, sa iyang suporta niini nga programa. 💙',
+            quote: 'Padayon sa pagkat-on ug pag-aplikar sa maayong mga mithi sa adlaw-adlaw nga kinabuhi! 🤝',
+        },
+        highlights: [
+            'Facilitated by Ms. Ligaya E. Bahian on ethical conduct, fairness, and personal integrity in public service',
+            'Supported by Municipal Mayor Atty. Jayfrancis D. Bago as part of LGU Opol’s ongoing values formation program',
+            'Strengthened workplace camaraderie, accountability, and compassionate service among MCDO Opol staff',
+            'Reinforced the daily application of moral values in serving Opol’s cooperative sector and community',
+        ],
+        stats: [
+            { label: 'Program', value: 'MVRP Session' },
+            { label: 'Facilitator', value: 'Ms. Ligaya E. Bahian' },
+            { label: 'Core Focus', value: 'Fairness & Integrity' },
+            { label: 'Documented Photos', value: '5 Official' },
+        ],
+        coverImage: mvrp42,
+        gallery: [
+            { src: mvrp42, title: 'MCDO Opol Team with MVRP Facilitator', caption: 'MCDO Opol staff with facilitator Ms. Ligaya E. Bahian following the Moral Values Reorientation Program session.' },
+            { src: mvrp43, title: 'Guided Reflection & Values Dialogue', caption: 'Ms. Ligaya E. Bahian leading an interactive session on good conduct, fairness, and self-development.' },
+            { src: mvrp44, title: 'Interactive Learning & Material Review', caption: 'MCDO personnel reviewing MVRP modules and sharing practical reflections on ethical public service.' },
+            { src: mvrp45, title: 'Team Solidarity & Commitment', caption: 'Group commemoration of the MCDO team with Ms. Ligaya E. Bahian in reaffirming shared values.' },
+            { src: mvrp46, title: 'Fellowship & Closing Moments', caption: 'Warm smiles and camaraderie among MCDO Opol staff after completing the MVRP session.' },
+        ],
+    },
     {
         id: 'pcdc-mo-5th-regular-meeting',
         slug: 'pcdc-mo-5th-regular-meeting',
@@ -660,8 +709,8 @@ export const ACHIEVEMENTS_DATA = [
 ];
 
 export const ACHIEVEMENTS_METRICS = {
-    totalMilestones: 12,
-    totalPhotos: 89,
+    totalMilestones: 13,
+    totalPhotos: 94,
     barangaysCovered: 14,
     cooperativesEngaged: '15+ Partners',
     complianceRating: '100% Tracked',
