@@ -1,38 +1,38 @@
 // PCDC-MO 5th Regular Meeting Photos (November 20, 2026)
-import pcdc1 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/920963393_122132690037463045_5133675323025745857_n.jpg';
-import pcdc2 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/920831862_122132666511463045_4937423204911822301_n.jpg';
-import pcdc3 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/923972893_122132666577463045_1226773519430796877_n.jpg';
-import pcdc4 from '../../Images/𝐏𝐫𝐨𝐯𝐢𝐧𝐜𝐢𝐚𝐥 𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 – 𝐌𝐢𝐬𝐚𝐦𝐢𝐬 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐥/925276000_122132666541463045_388012198316744273_n.jpg';
+import pcdc1 from '../../Images/PCDC Misamis Oriental/920963393_122132690037463045_5133675323025745857_n.jpg';
+import pcdc2 from '../../Images/PCDC Misamis Oriental/920831862_122132666511463045_4937423204911822301_n.jpg';
+import pcdc3 from '../../Images/PCDC Misamis Oriental/923972893_122132666577463045_1226773519430796877_n.jpg';
+import pcdc4 from '../../Images/PCDC Misamis Oriental/925276000_122132666541463045_388012198316744273_n.jpg';
 
 // Cooperative Month 2026 Culmination & Benchmarking Photos (October 28, 2026)
-import culminate1 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870306403_122126421771463045_3977143628986025847_n.jpg';
-import culminate2 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867463232_122126422113463045_4289295283903206893_n.jpg';
-import culminate3 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/869370723_122126422023463045_4831557042967766723_n.jpg';
-import culminate4 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867765845_122126422371463045_3592249780730471883_n.jpg';
-import culminate5 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867852755_122126421747463045_1761164190059529010_n.jpg';
-import culminate6 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/876711403_122126421777463045_2861167147159014626_n.jpg';
-import culminate7 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/869477240_122126422167463045_191265860453954411_n.jpg';
-import culminate8 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870146675_122126422257463045_4058090797961247936_n.jpg';
-import culminate9 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/869477247_122126421765463045_152898404142778744_n.jpg';
-import culminate10 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870530743_122126422017463045_1463702642671236941_n.jpg';
-import culminate11 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870669523_122126421951463045_5635440813449345343_n.jpg';
-import culminate12 from '../../Images/𝐂𝐎𝐎𝐏𝐄𝐑𝐀𝐓𝐈𝐕𝐄 𝐌𝐎𝐍𝐓𝐇 𝟐𝟎𝟐𝟔 𝐂𝐔𝐋𝐌𝐈𝐍𝐀𝐓𝐈𝐎𝐍 𝐂𝐔𝐌 𝐄𝐗𝐏𝐄𝐑𝐈𝐄𝐍𝐓𝐈𝐀𝐋 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐀𝐍𝐃 𝐁𝐄𝐍𝐂𝐇𝐌𝐀𝐑𝐊𝐈𝐍𝐆 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/870854735_122126422359463045_7258682316697574906_n.jpg';
+import culminate1 from '../../Images/Coop Month Culmination/870306403_122126421771463045_3977143628986025847_n.jpg';
+import culminate2 from '../../Images/Coop Month Culmination/867463232_122126422113463045_4289295283903206893_n.jpg';
+import culminate3 from '../../Images/Coop Month Culmination/869370723_122126422023463045_4831557042967766723_n.jpg';
+import culminate4 from '../../Images/Coop Month Culmination/867765845_122126422371463045_3592249780730471883_n.jpg';
+import culminate5 from '../../Images/Coop Month Culmination/867852755_122126421747463045_1761164190059529010_n.jpg';
+import culminate6 from '../../Images/Coop Month Culmination/876711403_122126421777463045_2861167147159014626_n.jpg';
+import culminate7 from '../../Images/Coop Month Culmination/869477240_122126422167463045_191265860453954411_n.jpg';
+import culminate8 from '../../Images/Coop Month Culmination/870146675_122126422257463045_4058090797961247936_n.jpg';
+import culminate9 from '../../Images/Coop Month Culmination/869477247_122126421765463045_152898404142778744_n.jpg';
+import culminate10 from '../../Images/Coop Month Culmination/870530743_122126422017463045_1463702642671236941_n.jpg';
+import culminate11 from '../../Images/Coop Month Culmination/870669523_122126421951463045_5635440813449345343_n.jpg';
+import culminate12 from '../../Images/Coop Month Culmination/870854735_122126422359463045_7258682316697574906_n.jpg';
 
 // OPEMCO Adopt-A-School Activity Photos (October 27, 2026)
-import opemco1 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/868058965_122125861935463045_2284291708636825083_n.jpg';
-import opemco2 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867796821_122125862019463045_3238629620660024733_n.jpg';
-import opemco3 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867380729_122125862103463045_839553460528309389_n.jpg';
-import opemco4 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/866254558_122125862067463045_1025909481043612140_n.jpg';
-import opemco5 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867412189_122125862013463045_1284294766281891296_n.jpg';
-import opemco6 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/866081397_122125862253463045_9089545305997874977_n.jpg';
-import opemco7 from '../../Images/𝐎𝐏𝐄𝐌𝐂𝐎 𝐀𝐃𝐎𝐏𝐓-𝐀-𝐒𝐂𝐇𝐎𝐎𝐋 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘/867975640_122125861995463045_3473644339312558436_n.jpg';
+import opemco1 from '../../Images/OPEMCO Adopt-A-School/868058965_122125861935463045_2284291708636825083_n.jpg';
+import opemco2 from '../../Images/OPEMCO Adopt-A-School/867796821_122125862019463045_3238629620660024733_n.jpg';
+import opemco3 from '../../Images/OPEMCO Adopt-A-School/867380729_122125862103463045_839553460528309389_n.jpg';
+import opemco4 from '../../Images/OPEMCO Adopt-A-School/866254558_122125862067463045_1025909481043612140_n.jpg';
+import opemco5 from '../../Images/OPEMCO Adopt-A-School/867412189_122125862013463045_1284294766281891296_n.jpg';
+import opemco6 from '../../Images/OPEMCO Adopt-A-School/866081397_122125862253463045_9089545305997874977_n.jpg';
+import opemco7 from '../../Images/OPEMCO Adopt-A-School/867975640_122125861995463045_3473644339312558436_n.jpg';
 
 // Cooperative Orientation-Seminar Photos (October 25, 2026)
-import coopOrient1 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/1.jpg';
-import coopOrient2 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/861693471_122125602621463045_938102877512096585_n.jpg';
-import coopOrient3 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/864479159_122125602597463045_827265974109845670_n.jpg';
-import coopOrient4 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/865774933_122125602741463045_5989716556185135914_n.jpg';
-import coopOrient5 from '../../Images/𝐂𝐨𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧-𝐒𝐞𝐦𝐢𝐧𝐚𝐫/867749316_122125602603463045_7811613409229438410_n.jpg';
+import coopOrient1 from '../../Images/Coop Orientation Seminar/1.jpg';
+import coopOrient2 from '../../Images/Coop Orientation Seminar/861693471_122125602621463045_938102877512096585_n.jpg';
+import coopOrient3 from '../../Images/Coop Orientation Seminar/864479159_122125602597463045_827265974109845670_n.jpg';
+import coopOrient4 from '../../Images/Coop Orientation Seminar/865774933_122125602741463045_5989716556185135914_n.jpg';
+import coopOrient5 from '../../Images/Coop Orientation Seminar/867749316_122125602603463045_7811613409229438410_n.jpg';
 
 // Mangrove Planting Photos (October 17, 2026)
 import mangrove1 from '../../Images/Mangrove Planting/1.png';
