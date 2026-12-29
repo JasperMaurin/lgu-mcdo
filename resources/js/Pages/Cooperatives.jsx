@@ -29,7 +29,6 @@ import PublicLayout from '../Components/Public/PublicLayout';
 import PageHeader from '../Components/Public/PageHeader';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
-import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 // ── Official Cooperatives Registry of Opol ──
@@ -366,8 +365,7 @@ export default function Cooperatives() {
                 <AnimatedGrid className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-10 sm:mb-12">
                     {STAT_ITEMS.map(({ label, value, icon: Icon, accent, tag }) => (
                         <AnimatedItem key={label}>
-                            <Tilt3DCard maxTilt={7}>
-                            <article className="public-card public-card-accent p-4 sm:p-5 h-full flex flex-col justify-between" data-accent={accent}>
+                            <article className="public-card p-4 sm:p-5 h-full flex flex-col justify-between" data-accent={accent}>
                                 <div>
                                     <div className="flex items-center justify-between gap-2 mb-2">
                                         <div className="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 flex items-center justify-center border border-slate-200/80 dark:border-slate-700/60">
@@ -385,7 +383,6 @@ export default function Cooperatives() {
                                     {label}
                                 </p>
                             </article>
-                            </Tilt3DCard>
                         </AnimatedItem>
                     ))}
                 </AnimatedGrid>
@@ -719,7 +716,7 @@ export default function Cooperatives() {
 
                 {/* ── Strategic Alignment: Bag-ong Opol 5 Pillars ── */}
                 <AnimatedSection className="max-w-6xl mx-auto mt-16 sm:mt-20">
-                    <div className="public-card public-card-accent p-6 sm:p-10" data-accent="red">
+                    <div className="public-card p-6 sm:p-10" data-accent="red">
                         <div className="space-y-4">
                             <div className="inline-flex items-center gap-2 bg-red-50 dark:bg-red-950/60 border border-red-200 dark:border-red-800/80 px-3.5 py-1 rounded-full text-red-700 dark:text-red-300 text-xs font-bold uppercase tracking-wider">
                                 <span>Municipal Strategic Vision Alignment</span>

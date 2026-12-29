@@ -443,6 +443,10 @@
     "file": "assets/bag-ong opol-Dt8FOg-4.jpg",
     "src": "resources/Images/bag-ong opol.jpg"
   },
+  "resources/Images/bagong_opol_balay/Bagong_opol_balay.jpg": {
+    "file": "assets/Bagong_opol_balay-CtfkWzsp.jpg",
+    "src": "resources/Images/bagong_opol_balay/Bagong_opol_balay.jpg"
+  },
   "resources/Images/barangay/Awang.jpg": {
     "file": "assets/Awang-BC7GU6G1.jpg",
     "src": "resources/Images/barangay/Awang.jpg"
@@ -527,22 +531,26 @@
     "file": "assets/merlyn-B57UUvD9.jpg",
     "src": "resources/Images/merlyn.jpg"
   },
-  "resources/Images/sketch/balay.jpg": {
-    "file": "assets/balay-BbXnFj-o.jpg",
-    "src": "resources/Images/sketch/balay.jpg"
+  "resources/Images/opol-coast-night.webp": {
+    "file": "assets/opol-coast-night-BGF72u7o.webp",
+    "src": "resources/Images/opol-coast-night.webp"
+  },
+  "resources/Images/opol-coast.webp": {
+    "file": "assets/opol-coast-BBiSMjtM.webp",
+    "src": "resources/Images/opol-coast.webp"
   },
   "resources/css/app.css": {
-    "file": "assets/app-qLeNBCFg.css",
+    "file": "assets/app-B-FoD7qL.css",
     "src": "resources/css/app.css",
     "isEntry": true
   },
   "resources/js/app.jsx": {
-    "file": "assets/app-CEOGXKEg.js",
+    "file": "assets/app-Dz5aFTLE.js",
     "name": "app",
     "src": "resources/js/app.jsx",
     "isEntry": true,
     "css": [
-      "assets/app-qLeNBCFg.css"
+      "assets/app-B-FoD7qL.css"
     ],
     "assets": [
       "assets/Vox-CpwE0YD8.jpg",
@@ -552,7 +560,6 @@
       "assets/merlyn-B57UUvD9.jpg",
       "assets/Jasper Maurin-e77FOSxC.jpg",
       "assets/mcdologs-CosqWPEp.jpg",
-      "assets/Coop-B640URS8.jpg",
       "assets/bag-ong opol-Dt8FOg-4.jpg",
       "assets/Awang-BC7GU6G1.jpg",
       "assets/Bagocboc-DcFBsam6.jpg",
@@ -581,8 +588,8 @@
       "assets/ProtectNature_Logo-9ZMmm1TH.png",
       "assets/ProtectNature_Logo_Dark-CaV-Lu4A.png",
       "assets/ProtectNature_Emblem-DP4UgalF.png",
-      "assets/balay-BbXnFj-o.jpg",
       "assets/Opol_Branding_Logo-DikDwrd5.png",
+      "assets/Bagong_opol_balay-CtfkWzsp.jpg",
       "assets/42-B66scaim.png",
       "assets/43-D825DoIz.png",
       "assets/44-nckqfcbN.png",
@@ -677,7 +684,9 @@
       "assets/3-BlOR28oc.png",
       "assets/4-CwqFi_fT.png",
       "assets/5-BS8Hbkhy.png",
-      "assets/Municipal Cooperative Development Office-DZ3W_qt2.png"
+      "assets/Municipal Cooperative Development Office-DZ3W_qt2.png",
+      "assets/opol-coast-BBiSMjtM.webp",
+      "assets/opol-coast-night-BGF72u7o.webp"
     ]
   }
 }

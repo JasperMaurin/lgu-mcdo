@@ -3,7 +3,6 @@ import { Head, router } from '@inertiajs/react';
 import { motion, AnimatePresence } from 'framer-motion';
 import DashboardLayout from '../../Components/Dashboard/layout/DashboardLayout';
 import { useTheme } from '../../hooks/useTheme';
-import { Tilt3DCard } from '../../Components/Public/Scroll3D';
 import {
     BuildingOffice2Icon,
     MagnifyingGlassIcon,
@@ -73,7 +72,6 @@ const OPOL_BARANGAYS = [
 ];
 
 const StatCard = ({ title, value, subtitle, icon: Icon, colorClass }) => (
-    <Tilt3DCard maxTilt={6}>
     <motion.div
         whileHover={{ y: -3 }}
         className="dashboard-card h-full relative overflow-hidden flex items-center justify-between"
@@ -87,7 +85,6 @@ const StatCard = ({ title, value, subtitle, icon: Icon, colorClass }) => (
             <Icon className="w-7 h-7" />
         </div>
     </motion.div>
-    </Tilt3DCard>
 );
 
 const ComplianceBadge = ({ status }) => {
@@ -2166,7 +2163,7 @@ export default function CooperativeProfiling({ profiles = [] }) {
                                 <div
                                     id="printable-report"
                                     className="bg-white text-slate-900 p-6 sm:p-8 max-w-[1120px] mx-auto shadow-xl rounded-xl border border-slate-200 space-y-3.5 font-sans"
-                                    style={{ color: '#16130f' }}
+                                    style={{ color: '#102545' }}
                                 >
                                     {/* Print-specific style tag */}
                                     <style>{`
@@ -2192,7 +2189,7 @@ export default function CooperativeProfiling({ profiles = [] }) {
                                                 margin: 0 !important;
                                                 padding: 8px 12px !important;
                                                 background: #ffffff !important;
-                                                color: #16130f !important;
+                                                color: #102545 !important;
                                                 box-shadow: none !important;
                                                 border: none !important;
                                                 font-family: ui-sans-serif, system-ui, -apple-system, sans-serif !important;

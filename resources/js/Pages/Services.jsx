@@ -29,7 +29,6 @@ import PageHeader from '../Components/Public/PageHeader';
 import SectionHeading from '../Components/Public/SectionHeading';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
-import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 // ── 8 Comprehensive MCDO Frontline Services ──
@@ -334,12 +333,12 @@ const COMPLIANCE_ROADMAP = [
 ];
 
 const SVC_SCHEMES = {
-    blue:    { grad: 'linear-gradient(135deg,#073528,#0f6b4e)', num: '#0f6b4e', shadow: 'rgba(15,107,78,0.24)'   },
-    red:     { grad: 'linear-gradient(135deg,#722f10,#c96223)', num: '#c96223', shadow: 'rgba(201,98,35,0.24)'   },
-    amber:   { grad: 'linear-gradient(135deg,#78350f,#d97706)', num: '#d97706', shadow: 'rgba(217,119,6,0.24)'   },
-    indigo:  { grad: 'linear-gradient(135deg,#5c3f16,#b1851f)', num: '#b1851f', shadow: 'rgba(177,133,31,0.24)'  },
-    emerald: { grad: 'linear-gradient(135deg,#124426,#16823f)', num: '#16823f', shadow: 'rgba(22,130,63,0.24)'   },
-    rose:    { grad: 'linear-gradient(135deg,#374323,#556a31)', num: '#556a31', shadow: 'rgba(85,106,49,0.24)'   },
+    blue:    '#095ac6',
+    red:     '#b7352b',
+    amber:   '#985007',
+    indigo:  '#5141b0',
+    emerald: '#08796e',
+    rose:    '#a9315c',
 };
 
 const SERVICE_CHECKLIST = [
@@ -437,7 +436,7 @@ export default function Services() {
                 <AnimatedGrid className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-10 sm:mb-12">
                     {STAT_METRICS.map(({ label, value, icon: Icon, accent, tag }) => (
                         <AnimatedItem key={label}>
-                            <article className="public-card public-card-accent p-4 sm:p-5 h-full flex flex-col justify-between" data-accent={accent}>
+                            <article className="public-card p-4 sm:p-5 h-full flex flex-col justify-between" data-accent={accent}>
                                 <div>
                                     <div className="flex items-center justify-between gap-2 mb-2">
                                         <div className="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 flex items-center justify-center border border-slate-200/80 dark:border-slate-700/60">
@@ -660,7 +659,6 @@ export default function Services() {
 
                 {/* ── Pre-Registration Seminar (PMES) Spotlight Hub ── */}
                 <AnimatedSection className="max-w-6xl mx-auto mb-20">
-                    <Tilt3DCard maxTilt={3}>
                     <div className="bg-gradient-to-br from-blue-950 via-blue-900 to-slate-900 rounded-3xl p-6 sm:p-10 text-white border border-indigo-400/35 shadow-2xl relative overflow-hidden">
                         <div className="absolute right-0 top-0 -mt-10 -mr-10 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
                         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -707,7 +705,6 @@ export default function Services() {
                             </div>
                         </div>
                     </div>
-                    </Tilt3DCard>
                 </AnimatedSection>
 
                 {/* ── 4-Step Client Journey Stepper ── */}
@@ -971,7 +968,7 @@ export default function Services() {
                         {/* Service cards grid */}
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
                             {SERVICE_CHECKLIST.map((cat, catIdx) => {
-                                const sc = SVC_SCHEMES[cat.scheme];
+                                const serviceColor = SVC_SCHEMES[cat.scheme];
                                 const CatIcon = cat.icon;
                                 const isFree = (fee) => fee === 'Free' || fee === 'None';
                                 return (
@@ -981,13 +978,10 @@ export default function Services() {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: '-50px' }}
                                         transition={{ duration: 0.5, delay: catIdx * 0.09, ease: 'easeOut' }}
-                                        whileHover={{ y: -6, transition: { duration: 0.22, ease: 'easeOut' } }}
                                         className="relative rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/60 shadow-sm"
-                                        onMouseEnter={(e) => { e.currentTarget.style.boxShadow = `0 16px 48px ${sc.shadow}, 0 4px 16px rgba(0,0,0,0.07)`; }}
-                                        onMouseLeave={(e) => { e.currentTarget.style.boxShadow = ''; }}
                                     >
-                                        {/* Colored gradient header */}
-                                        <div className="relative px-5 py-4 flex items-center gap-3" style={{ background: sc.grad }}>
+                                        {/* Service category */}
+                                        <div className="relative px-5 py-4 flex items-center gap-3" style={{ background: serviceColor }}>
                                             <motion.div
                                                 whileHover={{ rotate: 12, scale: 1.12 }}
                                                 transition={{ type: 'spring', stiffness: 260, damping: 18 }}
@@ -1027,7 +1021,7 @@ export default function Services() {
                                                     <div className="flex items-center gap-2 mb-3">
                                                         <span
                                                             className="w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-extrabold text-white shrink-0"
-                                                            style={{ background: sc.num }}
+                                                            style={{ background: serviceColor }}
                                                         >
                                                             {si + 1}
                                                         </span>
@@ -1045,12 +1039,12 @@ export default function Services() {
                                                                 <p className="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">{step.client}</p>
                                                             </div>
                                                         </div>
-                                                        <div className="rounded-xl overflow-hidden border" style={{ borderColor: sc.shadow.replace('0.22', '0.25') }}>
-                                                            <div className="px-3 py-1.5 flex items-center gap-1.5" style={{ backgroundColor: sc.shadow.replace('0.22', '0.18') }}>
-                                                                <CheckCircleIcon className="w-3 h-3 shrink-0" style={{ color: sc.num }} />
-                                                                <span className="text-[9px] font-extrabold uppercase tracking-widest" style={{ color: sc.num }}>Agency Actions</span>
+                                                        <div className="rounded-xl overflow-hidden border" style={{ borderColor: serviceColor + '40' }}>
+                                                            <div className="px-3 py-1.5 flex items-center gap-1.5 text-slate-800 dark:text-slate-100" style={{ backgroundColor: serviceColor + '1a' }}>
+                                                                <CheckCircleIcon className="w-3 h-3 shrink-0" />
+                                                                <span className="text-[9px] font-extrabold uppercase tracking-widest">Agency Actions</span>
                                                             </div>
-                                                            <div className="p-3" style={{ backgroundColor: sc.shadow.replace('0.22', '0.05') }}>
+                                                            <div className="p-3" style={{ backgroundColor: serviceColor + '0a' }}>
                                                                 <p className="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">{step.agency}</p>
                                                             </div>
                                                         </div>

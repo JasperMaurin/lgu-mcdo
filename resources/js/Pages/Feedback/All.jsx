@@ -25,11 +25,9 @@ import {
     CheckCircleIcon
 } from '@heroicons/react/24/outline';
 import { StarIcon as StarIconSolid } from '@heroicons/react/24/solid';
-import { Tilt3DCard } from '../../Components/Public/Scroll3D';
 
 // Reusable Components
 const StatCard = ({ title, value, subtitle, icon: Icon, colorClass }) => (
-    <Tilt3DCard maxTilt={6}>
     <motion.div whileHover={{ y: -4 }} className="dashboard-card h-full flex items-center justify-between">
         <div>
             <p className="text-sm font-medium text-slate-500 dark:text-slate-400 mb-1">{title}</p>
@@ -40,7 +38,6 @@ const StatCard = ({ title, value, subtitle, icon: Icon, colorClass }) => (
             <Icon className="w-8 h-8" />
         </div>
     </motion.div>
-    </Tilt3DCard>
 );
 
 const Badge = ({ type, text }) => {

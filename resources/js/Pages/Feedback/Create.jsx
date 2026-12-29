@@ -37,7 +37,7 @@ export default function CreateFeedback() {
                 <div className="p-6 max-w-[1600px] mx-auto space-y-6">
                     {/* Header */}
                     <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 bg-gradient-to-br from-blue-950 via-blue-800 to-slate-900 border border-indigo-400/25 p-8 rounded-3xl text-white shadow-2xl relative overflow-hidden">
-                        <div className="absolute top-0 left-0 right-0 h-[3px]" style={{ background: 'linear-gradient(90deg, #3ea681, #cba232, #dd7b3c)' }} />
+                        <div className="absolute top-0 left-0 right-0 h-[3px]" style={{ background: 'var(--brand-stripe)' }} />
                         <div className="absolute top-0 right-0 w-64 h-64 bg-red-500/25 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
                         <div className="relative z-10 flex items-center gap-4">
                             <div className="p-3 bg-white/10 rounded-2xl backdrop-blur-sm">

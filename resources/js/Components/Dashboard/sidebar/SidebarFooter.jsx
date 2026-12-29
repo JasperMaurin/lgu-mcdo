@@ -9,7 +9,7 @@ function SidebarFooter({ collapsed }) {
 
     if (collapsed) {
         return (
-            <div className="mt-auto py-3 px-2 flex flex-col items-center justify-center border-t border-slate-800/80 bg-[#0d1411]">
+            <div className="mt-auto py-3 px-2 flex flex-col items-center justify-center border-t border-slate-800/80 bg-[#091c38]">
                 <Tooltip content="Municipality of Opol · Official Seal">
                     <motion.div
                         whileHover={reducedMotion ? {} : { scale: 1.08 }}
@@ -23,9 +23,9 @@ function SidebarFooter({ collapsed }) {
                     </motion.div>
                 </Tooltip>
                 <div className="flex items-center gap-1.5 mt-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-indigo-300 shadow-xs" title="Champagne Brass" />
-                    <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-xs" title="Imperial Jade" />
-                    <span className="w-1.5 h-1.5 rounded-full bg-red-400 shadow-xs" title="Burnished Copper" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-indigo-300 shadow-xs" title="Periwinkle" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-xs" title="Ocean blue" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-red-400 shadow-xs" title="Coral" />
                 </div>
             </div>
         );
@@ -42,34 +42,30 @@ function SidebarFooter({ collapsed }) {
                     className="absolute inset-0 w-full h-full block"
                     preserveAspectRatio="none"
                 >
-                    {/* 1. Warm Champagne Ivory Top Highlight Ribbon */}
+
                     <path
                         d="M0 16 C60 8, 120 28, 155 36 C205 46, 245 46, 280 50 L280 84 L0 84 Z"
-                        fill="#f5eccb"
+                        fill="#fff0b5"
                     />
 
-                    {/* 2. Luminous Mint-Sage Accent Wave */}
                     <path
                         d="M0 22 C55 16, 115 34, 150 42 C195 52, 240 52, 280 56 L280 84 L0 84 Z"
-                        fill="#3ea681"
+                        fill="#22a9c4"
                     />
 
-                    {/* 3. Burnished Copper Terracotta Swoosh Ribbon (Right side) */}
                     <path
                         d="M115 42 C165 44, 220 50, 280 62 L280 84 L140 84 Z"
-                        fill="#c96223"
+                        fill="#f05b44"
                     />
 
-                    {/* 4. Rich Imperial Jade Main Wave */}
                     <path
                         d="M0 32 C45 24, 95 40, 140 50 C185 60, 230 60, 280 64 L280 84 L0 84 Z"
-                        fill="#0f6b4e"
+                        fill="#0961d9"
                     />
 
-                    {/* 5. Deep Obsidian Pine Base Anchor */}
                     <path
                         d="M0 44 C40 38, 85 50, 125 58 C175 66, 220 70, 280 74 L280 84 L0 84 Z"
-                        fill="#071f18"
+                        fill="#07162d"
                     />
                 </svg>
 

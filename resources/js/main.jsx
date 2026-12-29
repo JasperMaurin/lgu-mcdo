@@ -51,7 +51,7 @@ function App() {
                 e.preventDefault();
                 window.history.pushState({}, '', url.pathname + url.search + url.hash);
                 setCurrentPath(url.pathname);
-                window.scrollTo({ top: 0, behavior: 'smooth' });
+                window.scrollTo({ top: 0, behavior: 'instant' });
             }
         };
 

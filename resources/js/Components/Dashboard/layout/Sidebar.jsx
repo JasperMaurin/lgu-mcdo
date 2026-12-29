@@ -150,7 +150,7 @@ export default function Sidebar({ collapsed, onToggle, mobileOpen, onMobileClose
                 transition={{ duration: reducedMotion ? 0 : 0.25, ease: [0.4, 0, 0.2, 1] }}
                 className={`
                     fixed top-0 left-0 h-full z-50 flex flex-col
-                    bg-[#0d1411] text-white
+                    bg-[#091c38] text-white
                     border-r border-blue-900/50
                     shadow-2xl
                     transition-transform duration-300 ease-in-out
@@ -195,7 +195,7 @@ export default function Sidebar({ collapsed, onToggle, mobileOpen, onMobileClose
                 <button
                     type="button"
                     onClick={onToggle}
-                    className="hidden lg:flex absolute -right-3.5 top-6.5 w-7 h-7 rounded-full bg-[#131d19] border border-blue-400/40 items-center justify-center text-slate-300 hover:text-white hover:bg-blue-600 hover:border-blue-400 transition-all duration-200 shadow-md shadow-black/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 hover:scale-105"
+                    className="hidden lg:flex absolute -right-3.5 top-6.5 w-7 h-7 rounded-full bg-[#153057] border border-blue-400/40 items-center justify-center text-slate-300 hover:text-white hover:bg-blue-600 hover:border-blue-400 transition-all duration-200 shadow-md shadow-black/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 hover:scale-105"
                     aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
                 >
                     {collapsed ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}

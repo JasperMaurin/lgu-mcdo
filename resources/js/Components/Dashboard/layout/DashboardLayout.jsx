@@ -2,7 +2,6 @@ import Sidebar from './Sidebar';
 import Header from './Header';
 import { ToastProvider } from '../ui/Toast';
 import { DashboardSkeleton } from '../ui/LoadingSkeleton';
-import { Scroll3DCanvas, ScrollProgress3D } from '../../Public/Scroll3D';
 import { useMediaQuery } from '../../../hooks/useMediaQuery';
 
 export default function DashboardLayout({
@@ -30,8 +29,6 @@ export default function DashboardLayout({
     return (
         <ToastProvider>
             <div className="min-h-screen relative overflow-x-clip bg-slate-100 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
-                <ScrollProgress3D showCompass={false} />
-                <Scroll3DCanvas variant="dashboard" />
                 <Sidebar
                     collapsed={sidebarCollapsed}
                     onToggle={onSidebarToggle}

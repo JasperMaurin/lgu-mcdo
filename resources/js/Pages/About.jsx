@@ -72,7 +72,6 @@ import PageHeader from '../Components/Public/PageHeader';
 import SectionHeading from '../Components/Public/SectionHeading';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
-import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 const TEAM = [
@@ -583,8 +582,7 @@ export default function About() {
                         />
 
                         {/* Featured MCDO Overview Card */}
-                        <Tilt3DCard maxTilt={2.5} className="mb-10">
-                        <div className="public-card public-card-accent p-6 sm:p-10 corner-ornament" data-accent="blue">
+                        <div className="mb-10 public-card p-6 sm:p-10" data-accent="blue">
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                                 <div className="lg:col-span-8 space-y-4">
                                     <div className="inline-flex items-center gap-2 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800/80 px-3 py-1 rounded-full text-blue-700 dark:text-blue-300 text-xs font-bold uppercase tracking-wider">
@@ -656,7 +654,6 @@ export default function About() {
                                 </div>
                             </div>
                         </div>
-                        </Tilt3DCard>
 
                         {/* Four Key Mandates Grid */}
                         <div className="mb-6">
@@ -700,7 +697,7 @@ export default function About() {
                         />
 
                         {/* Opol Narrative & Profile Grid */}
-                        <div className="public-card public-card-accent p-6 sm:p-10 mb-10" data-accent="red">
+                        <div className="public-card p-6 sm:p-10 mb-10" data-accent="red">
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                                 {/* Left Narrative & Key Stats */}
                                 <div className="lg:col-span-7 space-y-5">
@@ -860,7 +857,7 @@ export default function About() {
                             <AnimatedGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
                                 {BAG_ONG_OPOL_PILLARS.map(({ number, name, sector, tagline, accent, badge, glow, iconBox, logoDark, logoWhite, emblem, checkColor, highlights }) => (
                                     <AnimatedItem key={name}>
-                                        <article className="public-card public-card-accent p-5 h-full flex flex-col justify-between group hover:shadow-xl transition-all duration-300" data-accent={accent}>
+                                        <article className="public-card p-5 h-full flex flex-col justify-between group hover:shadow-xl transition-all duration-300" data-accent={accent}>
                                             <div>
                                                 {/* Top Row: Pillar Number + Official Tagline Badge */}
                                                 <div className="flex items-center justify-between gap-2 mb-3">
@@ -935,7 +932,7 @@ export default function About() {
                             <AnimatedGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
                                 {OPOL_HIGHLIGHTS.map(({ icon: Icon, title, desc, accent, tag }) => (
                                     <AnimatedItem key={title}>
-                                        <article className="public-card public-card-accent p-5 sm:p-6 h-full flex flex-col justify-between" data-accent={accent}>
+                                        <article className="public-card p-5 sm:p-6 h-full flex flex-col justify-between" data-accent={accent}>
                                             <div>
                                                 <div className="flex items-center justify-between gap-3 mb-4">
                                                     <div className="w-11 h-11 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 flex items-center justify-center border border-slate-200/80 dark:border-slate-700/60">
@@ -1151,7 +1148,7 @@ export default function About() {
                         {/* Mission & Vision Cards */}
                         <AnimatedGrid className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 mb-12">
                             <AnimatedItem>
-                                <article className="public-card public-card-accent p-7 sm:p-10 h-full flex flex-col justify-between" data-accent="red">
+                                <article className="public-card p-7 sm:p-10 h-full flex flex-col justify-between" data-accent="red">
                                     <div>
                                         <div className="w-14 h-14 rounded-2xl bg-red-600 flex items-center justify-center mb-6 shadow-sm">
                                             <BoltIcon className="w-6 h-6 text-white" />
@@ -1168,7 +1165,7 @@ export default function About() {
                             </AnimatedItem>
 
                             <AnimatedItem>
-                                <article className="public-card public-card-accent p-7 sm:p-10 h-full flex flex-col justify-between" data-accent="blue">
+                                <article className="public-card p-7 sm:p-10 h-full flex flex-col justify-between" data-accent="blue">
                                     <div>
                                         <div className="w-14 h-14 rounded-2xl bg-blue-600 flex items-center justify-center mb-6 shadow-sm">
                                             <EyeIcon className="w-6 h-6 text-white" />
@@ -1202,7 +1199,7 @@ export default function About() {
                         <AnimatedGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mb-8">
                             {CORE_VALUES.map(({ letter, title, desc, color, accent }) => (
                                 <AnimatedItem key={title}>
-                                    <article className="public-card public-card-accent p-6 sm:p-7 h-full flex flex-col justify-between" data-accent={accent}>
+                                    <article className="public-card p-6 sm:p-7 h-full flex flex-col justify-between" data-accent={accent}>
                                         <div>
                                             <div className="flex items-center justify-between gap-3 mb-4">
                                                 <div className={`w-12 h-12 rounded-2xl ${color} font-outfit font-extrabold text-xl flex items-center justify-center shadow-sm`}>
@@ -1459,7 +1456,7 @@ export default function About() {
                                 <AnimatedItem key={name}>
                                     <article className="public-card p-6 text-center h-full group flex flex-col justify-between">
                                         <div>
-                                            <div className="w-28 h-36 mx-auto rounded-2xl bg-slate-100 dark:bg-slate-700 mb-4 overflow-hidden public-photo-frame border border-slate-200/80 dark:border-slate-700/60 ring-2 ring-transparent group-hover:ring-red-500/20 dark:group-hover:ring-red-400/20 transition-all duration-300 shadow-sm">
+                                            <div className="w-28 h-36 mx-auto rounded-2xl bg-slate-100 dark:bg-slate-700 mb-4 overflow-hidden border border-slate-200/80 dark:border-slate-700/60 ring-2 ring-transparent group-hover:ring-red-500/20 dark:group-hover:ring-red-400/20 transition-all duration-300 shadow-sm">
                                                 <img
                                                     src={img}
                                                     alt={name}

@@ -1,20 +1,17 @@
-import { useEffect, useState } from 'react';
+import { useLayoutEffect, useState } from 'react';
 
 export function useTheme() {
-    const [isDark, setIsDark] = useState(false);
+    const [isDark, setIsDark] = useState(() => {
+        if (typeof window === 'undefined') return false;
+        const saved = localStorage.getItem('theme');
+        return saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    });
     const [mounted, setMounted] = useState(false);
 
-    useEffect(() => {
-        const savedTheme = localStorage.getItem('theme');
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        setIsDark(savedTheme === 'dark' || (!savedTheme && prefersDark));
-        setMounted(true);
-    }, []);
-
-    useEffect(() => {
-        if (!mounted) return;
+    useLayoutEffect(() => {
         document.documentElement.classList.toggle('dark', isDark);
-    }, [isDark, mounted]);
+        setMounted(true);
+    }, [isDark]);
 
     const toggleTheme = () => {
         setIsDark((prev) => {
