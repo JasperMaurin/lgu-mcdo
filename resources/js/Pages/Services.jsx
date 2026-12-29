@@ -29,6 +29,7 @@ import PageHeader from '../Components/Public/PageHeader';
 import SectionHeading from '../Components/Public/SectionHeading';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
+import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 // ── 8 Comprehensive MCDO Frontline Services ──
@@ -333,12 +334,12 @@ const COMPLIANCE_ROADMAP = [
 ];
 
 const SVC_SCHEMES = {
-    blue:    { grad: 'linear-gradient(135deg,#1e3a8a,#2563eb)', num: '#2563eb', shadow: 'rgba(37,99,235,0.22)'   },
-    red:     { grad: 'linear-gradient(135deg,#7f1d1d,#dc2626)', num: '#dc2626', shadow: 'rgba(220,38,38,0.22)'   },
-    amber:   { grad: 'linear-gradient(135deg,#78350f,#d97706)', num: '#d97706', shadow: 'rgba(217,119,6,0.22)'   },
-    indigo:  { grad: 'linear-gradient(135deg,#312e81,#4f46e5)', num: '#4f46e5', shadow: 'rgba(79,70,229,0.22)'   },
-    emerald: { grad: 'linear-gradient(135deg,#064e3b,#059669)', num: '#059669', shadow: 'rgba(5,150,105,0.22)'   },
-    rose:    { grad: 'linear-gradient(135deg,#881337,#e11d48)', num: '#e11d48', shadow: 'rgba(225,29,72,0.22)'   },
+    blue:    { grad: 'linear-gradient(135deg,#073528,#0f6b4e)', num: '#0f6b4e', shadow: 'rgba(15,107,78,0.24)'   },
+    red:     { grad: 'linear-gradient(135deg,#722f10,#c96223)', num: '#c96223', shadow: 'rgba(201,98,35,0.24)'   },
+    amber:   { grad: 'linear-gradient(135deg,#78350f,#d97706)', num: '#d97706', shadow: 'rgba(217,119,6,0.24)'   },
+    indigo:  { grad: 'linear-gradient(135deg,#5c3f16,#b1851f)', num: '#b1851f', shadow: 'rgba(177,133,31,0.24)'  },
+    emerald: { grad: 'linear-gradient(135deg,#124426,#16823f)', num: '#16823f', shadow: 'rgba(22,130,63,0.24)'   },
+    rose:    { grad: 'linear-gradient(135deg,#374323,#556a31)', num: '#556a31', shadow: 'rgba(85,106,49,0.24)'   },
 };
 
 const SERVICE_CHECKLIST = [
@@ -659,7 +660,8 @@ export default function Services() {
 
                 {/* ── Pre-Registration Seminar (PMES) Spotlight Hub ── */}
                 <AnimatedSection className="max-w-6xl mx-auto mb-20">
-                    <div className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 rounded-3xl p-6 sm:p-10 text-white border-2 border-blue-500/40 shadow-2xl relative overflow-hidden">
+                    <Tilt3DCard maxTilt={3}>
+                    <div className="bg-gradient-to-br from-blue-950 via-blue-900 to-slate-900 rounded-3xl p-6 sm:p-10 text-white border border-indigo-400/35 shadow-2xl relative overflow-hidden">
                         <div className="absolute right-0 top-0 -mt-10 -mr-10 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
                         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                             <div className="lg:col-span-8 space-y-4">
@@ -705,6 +707,7 @@ export default function Services() {
                             </div>
                         </div>
                     </div>
+                    </Tilt3DCard>
                 </AnimatedSection>
 
                 {/* ── 4-Step Client Journey Stepper ── */}
@@ -1097,8 +1100,7 @@ export default function Services() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.5, delay: 0.55 }}
-                            className="mt-8 p-5 sm:p-6 rounded-2xl border flex flex-col sm:flex-row items-center justify-between gap-4"
-                            style={{ background: 'linear-gradient(135deg,#fff5f5,#fff)', borderColor: 'rgba(220,38,38,0.18)' }}
+                            className="mt-8 p-5 sm:p-6 rounded-2xl border border-red-200/80 dark:border-red-900/50 bg-gradient-to-br from-red-50 to-white dark:from-red-950/35 dark:to-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm"
                         >
                             <div className="flex items-center gap-3">
                                 <div className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center shrink-0 shadow-sm">

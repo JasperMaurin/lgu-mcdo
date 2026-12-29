@@ -72,6 +72,7 @@ import PageHeader from '../Components/Public/PageHeader';
 import SectionHeading from '../Components/Public/SectionHeading';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
+import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 const TEAM = [
@@ -79,7 +80,7 @@ const TEAM = [
         name: 'Mailyn Quiblat',
         role: 'MCDO Designate',
         img: mailynImg,
-        fallback: 'Mailyn+Quiblat&background=1d4ed8',
+        fallback: 'Mailyn+Quiblat&background=0f6b4e',
         tag: 'Office Head',
         desc: 'Leads municipal cooperative development programs, inter-agency partnerships with CDA, and strategic policy implementation across Opol.',
     },
@@ -87,7 +88,7 @@ const TEAM = [
         name: 'Darline Yasay',
         role: 'MCDO Staff',
         img: darlineImg,
-        fallback: 'Darline+Yasay&background=EF4444',
+        fallback: 'Darline+Yasay&background=b04d16',
         tag: 'Operations & Records',
         desc: 'Facilitates cooperative registrations, membership assistance, annual compliance document intake, and day-to-day office coordination.',
     },
@@ -193,8 +194,8 @@ const OPOL_BARANGAYS = [
         icon: '🌴',
         accent: 'blue',
         img: brgyBonbon,
-        imgGradient: 'from-cyan-900/80 via-cyan-800/50 to-transparent',
-        iconBg: 'bg-cyan-50 text-cyan-600 dark:bg-cyan-950/50 dark:text-cyan-400 border-cyan-200 dark:border-cyan-900/60',
+        imgGradient: 'from-sky-900/80 via-sky-800/50 to-transparent',
+        iconBg: 'bg-sky-50 text-sky-600 dark:bg-sky-950/50 dark:text-sky-400 border-sky-200 dark:border-sky-900/60',
         desc: 'Renowned beach resorts, coastal hospitality ventures, aquaculture ponds, and family eco-tourism destinations.',
     },
     {
@@ -582,7 +583,8 @@ export default function About() {
                         />
 
                         {/* Featured MCDO Overview Card */}
-                        <div className="public-card public-card-accent p-6 sm:p-10 mb-10" data-accent="blue">
+                        <Tilt3DCard maxTilt={2.5} className="mb-10">
+                        <div className="public-card public-card-accent p-6 sm:p-10 corner-ornament" data-accent="blue">
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                                 <div className="lg:col-span-8 space-y-4">
                                     <div className="inline-flex items-center gap-2 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800/80 px-3 py-1 rounded-full text-blue-700 dark:text-blue-300 text-xs font-bold uppercase tracking-wider">
@@ -654,6 +656,7 @@ export default function About() {
                                 </div>
                             </div>
                         </div>
+                        </Tilt3DCard>
 
                         {/* Four Key Mandates Grid */}
                         <div className="mb-6">

@@ -25,19 +25,22 @@ import {
     CheckCircleIcon
 } from '@heroicons/react/24/outline';
 import { StarIcon as StarIconSolid } from '@heroicons/react/24/solid';
+import { Tilt3DCard } from '../../Components/Public/Scroll3D';
 
 // Reusable Components
 const StatCard = ({ title, value, subtitle, icon: Icon, colorClass }) => (
-    <motion.div whileHover={{ y: -4 }} className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex items-center justify-between">
+    <Tilt3DCard maxTilt={6}>
+    <motion.div whileHover={{ y: -4 }} className="dashboard-card h-full flex items-center justify-between">
         <div>
-            <p className="text-sm font-medium text-slate-500 mb-1">{title}</p>
-            <h3 className="text-3xl font-bold text-slate-800 dark:text-white mb-1">{value}</h3>
+            <p className="text-sm font-medium text-slate-500 dark:text-slate-400 mb-1">{title}</p>
+            <h3 className="font-outfit text-3xl font-extrabold text-slate-900 dark:text-white mb-1 tabular-nums">{value}</h3>
             <p className={`text-xs font-semibold ${colorClass}`}>{subtitle}</p>
         </div>
-        <div className={`p-4 rounded-xl bg-slate-50 dark:bg-slate-800 ${colorClass}`}>
+        <div className={`p-4 rounded-xl bg-slate-100/80 dark:bg-slate-800 border border-slate-200/60 dark:border-slate-700/60 ${colorClass}`}>
             <Icon className="w-8 h-8" />
         </div>
     </motion.div>
+    </Tilt3DCard>
 );
 
 const Badge = ({ type, text }) => {

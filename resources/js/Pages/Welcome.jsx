@@ -1,7 +1,7 @@
 import bagOngOpol from '../../Images/bag-ong opol.jpg';
 export default function Welcome() {
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-600 to-indigo-800 flex items-center justify-center px-4">
+        <div className="min-h-screen bg-gradient-to-br from-blue-900 via-blue-800 to-red-900 flex items-center justify-center px-4">
             <div className="bg-white/20 backdrop-blur-md border border-white/30 shadow-2xl rounded-2xl p-10 max-w-xl w-full text-center">
                 <h1 className="text-5xl font-extrabold text-white mb-10 drop-shadow-lg">
                     👋 Welcome to Inertia + React + Tailwind

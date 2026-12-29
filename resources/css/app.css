@@ -7,12 +7,134 @@
 @source '../**/*.blade.php';
 @source '../**/*.js';
 
+/* ═══════════════════════════════════════════════════════════════════════
+   OPOL TERRA & JADE — Signature Design System Palette
+   Warm Architectural Alabaster / Deep Obsidian Charcoal
+   Primary:   Deep Imperial Jade   (remapped onto blue-*)
+   Secondary: Burnished Copper     (remapped onto red-*)
+   Tertiary:  Antique Brass Gold   (remapped onto indigo-*)
+   Neutral:   Warm Mineral Stone   (remapped onto slate-*)
+   ═══════════════════════════════════════════════════════════════════════ */
 @theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
   --font-outfit: 'Outfit', ui-sans-serif, system-ui, sans-serif;
-  --animate-fade-in-up: fade-in-up 0.5s ease-out;
-  --animate-slide-in-left: slide-in-left 0.5s ease-out;
-  --animate-bounce-slow: bounce 2s infinite;
-  --animate-shimmer: shimmer 2s infinite;
+  --font-serif-editorial: 'Fraunces', ui-serif, Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Neutral Scale: Warm Mineral Stone & Obsidian Charcoal */
+  --color-slate-50: #f8f5ef;
+  --color-slate-100: #f1ece3;
+  --color-slate-200: #e3dbcd;
+  --color-slate-300: #cfc4b1;
+  --color-slate-400: #9a8e7c;
+  --color-slate-500: #6e6353;
+  --color-slate-600: #52493d;
+  --color-slate-700: #3a332a;
+  --color-slate-800: #241f19;
+  --color-slate-900: #16130f;
+  --color-slate-950: #0c0a08;
+
+  /* Primary Brand: Deep Imperial Jade / Botanical Forest */
+  --color-blue-50: #ecf7f2;
+  --color-blue-100: #d2eee2;
+  --color-blue-200: #a6ddc6;
+  --color-blue-300: #6ec5a4;
+  --color-blue-400: #3ea681;
+  --color-blue-500: #1e8765;
+  --color-blue-600: #0f6b4e;
+  --color-blue-700: #0b553e;
+  --color-blue-800: #094332;
+  --color-blue-900: #073528;
+  --color-blue-950: #041f18;
+
+  /* Secondary Brand: Burnished Copper Terracotta */
+  --color-red-50: #fdf4ed;
+  --color-red-100: #f9e3d2;
+  --color-red-200: #f2c2a0;
+  --color-red-300: #e89c68;
+  --color-red-400: #dd7b3c;
+  --color-red-500: #c96223;
+  --color-red-600: #b04d16;
+  --color-red-700: #8f3b10;
+  --color-red-800: #722f10;
+  --color-red-900: #5c2710;
+  --color-red-950: #331306;
+
+  /* Tertiary Brand: Antique Brass / Smoked Ochre */
+  --color-indigo-50: #fbf8ec;
+  --color-indigo-100: #f5eccb;
+  --color-indigo-200: #ead892;
+  --color-indigo-300: #dcbf5a;
+  --color-indigo-400: #cba232;
+  --color-indigo-500: #b1851f;
+  --color-indigo-600: #8f6716;
+  --color-indigo-700: #724f14;
+  --color-indigo-800: #5c3f16;
+  --color-indigo-900: #4b3416;
+  --color-indigo-950: #2b1c0a;
+
+  /* Tuned Status Hue: Crisp Spring Leaf (stays distinct from Deep Jade!) */
+  --color-emerald-50: #effbf3;
+  --color-emerald-100: #daf5e3;
+  --color-emerald-200: #b6eac8;
+  --color-emerald-300: #7ed99e;
+  --color-emerald-400: #43c271;
+  --color-emerald-500: #22a352;
+  --color-emerald-600: #16823f;
+  --color-emerald-700: #146734;
+  --color-emerald-800: #14522c;
+  --color-emerald-900: #124426;
+  --color-emerald-950: #062513;
+
+  /* Tuned Accent Hue: Deep Sage-Teal for sky-* */
+  --color-sky-50: #eef8f7;
+  --color-sky-100: #d5efec;
+  --color-sky-200: #addfd9;
+  --color-sky-300: #76c7bf;
+  --color-sky-400: #44a9a1;
+  --color-sky-500: #258d85;
+  --color-sky-600: #19706a;
+  --color-sky-700: #175a56;
+  --color-sky-800: #164846;
+  --color-sky-900: #153c3a;
+  --color-sky-950: #072221;
+
+  /* Tuned Accent Hue: Deep Olive / Smoked Moss for purple-* */
+  --color-purple-50: #f5f7ef;
+  --color-purple-100: #e7ecdb;
+  --color-purple-200: #d1dab9;
+  --color-purple-300: #b1c18c;
+  --color-purple-400: #90a563;
+  --color-purple-500: #6f8743;
+  --color-purple-600: #556a31;
+  --color-purple-700: #435328;
+  --color-purple-800: #374323;
+  --color-purple-900: #2f3a20;
+  --color-purple-950: #181f0f;
+
+  --animate-fade-in-up: fade-in-up 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-slide-in-left: slide-in-left 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-bounce-slow: bounce 2.4s infinite;
+  --animate-shimmer: shimmer 2.4s infinite;
+  --animate-float-3d: float-3d 7s ease-in-out infinite;
+}
+
+:root {
+  --brand-jade: #0f6b4e;
+  --brand-jade-bright: #1e8765;
+  --brand-copper: #b04d16;
+  --brand-copper-bright: #dd7b3c;
+  --brand-brass: #b1851f;
+  --brand-brass-bright: #cba232;
+  --surface-canvas: #f5f1e8;
+  --surface-card: #fffdf9;
+  --surface-line: rgba(110, 99, 83, 0.16);
+}
+
+.dark {
+  --surface-canvas: #0c0a08;
+  --surface-card: #16130f;
+  --surface-line: rgba(207, 196, 177, 0.11);
 }
 
 @keyframes fade-in-up {
@@ -20,7 +142,6 @@
     opacity: 0;
     transform: translateY(20px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -32,7 +153,6 @@
     opacity: 0;
     transform: translateX(-20px);
   }
-
   to {
     opacity: 1;
     transform: translateX(0);
@@ -40,12 +160,9 @@
 }
 
 @keyframes bounce {
-
-  0%,
-  100% {
+  0%, 100% {
     transform: translateY(0);
   }
-
   50% {
     transform: translateY(-5px);
   }
@@ -55,19 +172,24 @@
   0% {
     background-position: -200% 0;
   }
-
   100% {
     background-position: 200% 0;
   }
 }
 
-@keyframes pulse-dot {
+@keyframes float-3d {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotateX(0deg) rotateY(0deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 14px) rotateX(2.5deg) rotateY(-2.5deg);
+  }
+}
 
-  0%,
-  100% {
+@keyframes pulse-dot {
+  0%, 100% {
     opacity: 0.6;
   }
-
   50% {
     opacity: 1;
   }
@@ -77,13 +199,22 @@
   0% {
     background-position: 0% 50%;
   }
-
   50% {
     background-position: 100% 50%;
   }
-
   100% {
     background-position: 0% 50%;
+  }
+}
+
+@keyframes slow-aurora {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(3%, -2%, 0) scale(1.06);
+    opacity: 0.8;
   }
 }
 
@@ -99,29 +230,110 @@
   animation: var(--animate-bounce-slow);
 }
 
+.animate-float-3d {
+  animation: var(--animate-float-3d);
+}
+
 .font-outfit {
   font-family: var(--font-outfit);
 }
 
-/* ═══════════════════════════════════════════
-   Dashboard design system (unchanged)
-   ═══════════════════════════════════════════ */
+.font-serif-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   3D Scroll Perspective Utilities
+   Always use overflow-x: clip so sticky headers remain rock-solid!
+   ═══════════════════════════════════════════════════════════════════════ */
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  transition: background-color 0.35s ease, color 0.35s ease;
+  background-color: var(--surface-canvas);
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--surface-canvas);
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+.scene-3d {
+  perspective: 1400px;
+  perspective-origin: 50% 42%;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.depth-layer-sm {
+  transform: translateZ(18px);
+}
+
+.depth-layer-md {
+  transform: translateZ(34px);
+}
+
+.depth-layer-lg {
+  transform: translateZ(52px);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Dashboard Design System — Architectural Glass & Elevated Surfaces
+   ═══════════════════════════════════════════════════════════════════════ */
 .dashboard-card {
-  @apply bg-white/80 dark:bg-slate-800/70 backdrop-blur-xl p-5 md:p-6 rounded-2xl shadow-lg border border-slate-200/60 dark:border-slate-700/50 transition-all duration-300 ease-in-out;
+  background: linear-gradient(160deg, rgba(255, 253, 249, 0.96), rgba(248, 245, 239, 0.86));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  @apply p-5 md:p-6 rounded-2xl border border-slate-200/80 transition-all duration-300 ease-out;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 14px 34px -18px rgba(22, 19, 15, 0.16),
+    0 2px 8px -2px rgba(22, 19, 15, 0.05);
+}
+
+.dark .dashboard-card {
+  background: linear-gradient(160deg, rgba(28, 24, 19, 0.88), rgba(18, 15, 11, 0.82));
+  border-color: rgba(207, 196, 177, 0.11);
+  box-shadow:
+    0 1px 0 rgba(255, 248, 232, 0.06) inset,
+    0 18px 40px -20px rgba(0, 0, 0, 0.72);
 }
 
 .dashboard-card:hover {
-  @apply shadow-xl border-slate-300/60 dark:border-slate-600/50;
+  border-color: rgba(15, 107, 78, 0.4);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 1) inset,
+    0 22px 42px -18px rgba(15, 107, 78, 0.2),
+    0 4px 12px -4px rgba(176, 77, 22, 0.08);
 }
 
-/* Custom scrollbar */
+.dark .dashboard-card:hover {
+  border-color: rgba(62, 166, 129, 0.36);
+  box-shadow:
+    0 1px 0 rgba(110, 197, 164, 0.12) inset,
+    0 22px 48px -20px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(62, 166, 129, 0.14);
+}
+
+/* Custom scrollbar — Jade & Warm Stone */
 .scrollbar-thin {
   scrollbar-width: thin;
-  scrollbar-color: rgb(100 116 139 / 0.3) transparent;
+  scrollbar-color: rgba(15, 107, 78, 0.35) transparent;
 }
 
 .scrollbar-thin::-webkit-scrollbar {
-  width: 4px;
+  width: 5px;
+  height: 5px;
 }
 
 .scrollbar-thin::-webkit-scrollbar-track {
@@ -129,8 +341,23 @@
 }
 
 .scrollbar-thin::-webkit-scrollbar-thumb {
-  background-color: rgb(100 116 139 / 0.3);
+  background-color: rgba(15, 107, 78, 0.32);
   border-radius: 9999px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(176, 77, 22, 0.55);
+}
+
+/* Global selection color */
+::selection {
+  background-color: rgba(15, 107, 78, 0.22);
+  color: #073528;
+}
+
+.dark ::selection {
+  background-color: rgba(62, 166, 129, 0.32);
+  color: #f8f5ef;
 }
 
 /* Sidebar premium styles */
@@ -139,8 +366,18 @@
   will-change: transform, background-color;
 }
 
-@media (prefers-reduced-motion: reduce) {
+/* Focus visible — Burnished Copper accent */
+:focus-visible {
+  outline: 2px solid #b04d16;
+  outline-offset: 2px;
+}
 
+.dark :focus-visible {
+  outline-color: #dd7b3c;
+}
+
+/* Reduced motion safeguard */
+@media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
@@ -151,83 +388,107 @@
   }
 }
 
-/* Focus visible — Red accent */
-:focus-visible {
-  outline: 2px solid #ef4444;
-  outline-offset: 2px;
-}
+/* ═══════════════════════════════════════════════════════════════════════
+   PUBLIC PAGES — Opol Terra & Jade Architectural System
+   ═══════════════════════════════════════════════════════════════════════ */
 
-.dark :focus-visible {
-  outline-color: #f87171;
-}
-
-/* Smooth theme transition */
-html {
-  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
-}
-
-html.dark {
-  color-scheme: dark;
-}
-
-
-/* ═══════════════════════════════════════════
-   PUBLIC PAGES — Solid Blue / White / Red Theme (No Gradients)
-   ═══════════════════════════════════════════ */
-
-/* Base page wrapper - Solid clean light neutral / solid dark navy */
 .public-page {
-  @apply min-h-screen font-sans transition-colors duration-300;
-  background-color: #f8fafc;
+  @apply min-h-screen font-sans transition-colors duration-300 relative;
+  background-color: #f5f1e8;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 10% -4%, rgba(15, 107, 78, 0.09), transparent 62%),
+    radial-gradient(ellipse 56% 44% at 92% 10%, rgba(176, 77, 22, 0.09), transparent 60%),
+    radial-gradient(ellipse 52% 46% at 52% 96%, rgba(177, 133, 31, 0.08), transparent 65%);
   @apply text-slate-800;
 }
 
 .dark .public-page {
-  background-color: #090d16;
+  background-color: #0c0a08;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 10% -4%, rgba(30, 135, 101, 0.16), transparent 62%),
+    radial-gradient(ellipse 56% 44% at 92% 10%, rgba(201, 98, 35, 0.14), transparent 60%),
+    radial-gradient(ellipse 52% 46% at 52% 96%, rgba(177, 133, 31, 0.1), transparent 65%);
   @apply text-slate-100;
 }
 
-/* Ambient background - Pure solid pattern without gradient blobs */
+/* Ambient architectural background */
 .public-bg {
   @apply fixed inset-0 z-0 overflow-hidden pointer-events-none;
 }
 
-/* Subtle crisp grid pattern using solid single-pixel lines */
+/* Subtle aurora glow orbs */
+.aurora-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(88px);
+  pointer-events: none;
+  animation: slow-aurora 16s ease-in-out infinite;
+}
+
+/* Subtle crisp architectural grid */
 .public-grid-pattern {
-  background-size: 36px 36px;
+  background-size: 48px 48px;
   background-image:
-    linear-gradient(to right, rgb(148 163 184 / 0.12) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(148 163 184 / 0.12) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 107, 78, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 107, 78, 0.065) 1px, transparent 1px);
 }
 
 .dark .public-grid-pattern {
   background-image:
-    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(110, 197, 164, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(110, 197, 164, 0.055) 1px, transparent 1px);
 }
 
-/* ─── Card — Clean Solid Surface with High-Contrast Border ─── */
+/* Subtle editorial dot grain */
+.public-dot-pattern {
+  background-image: radial-gradient(rgba(176, 77, 22, 0.12) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.dark .public-dot-pattern {
+  background-image: radial-gradient(rgba(203, 162, 50, 0.11) 1px, transparent 1px);
+}
+
+/* ─── Elevated Architectural Glass Card ─── */
 .public-card {
-  @apply bg-white rounded-2xl shadow-sm border border-slate-200 transition-all duration-300 ease-in-out;
+  background: linear-gradient(165deg, rgba(255, 253, 249, 0.94) 0%, rgba(250, 246, 238, 0.88) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  @apply rounded-2xl border border-slate-200/90 transition-all duration-300 ease-out;
   position: relative;
   overflow: hidden;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 12px 32px -18px rgba(22, 19, 15, 0.18),
+    0 2px 6px -2px rgba(22, 19, 15, 0.05);
 }
 
 .dark .public-card {
-  @apply bg-slate-900 border-slate-800;
+  background: linear-gradient(165deg, rgba(26, 22, 17, 0.88) 0%, rgba(16, 13, 10, 0.84) 100%);
+  border-color: rgba(207, 196, 177, 0.12);
+  box-shadow:
+    0 1px 0 rgba(255, 247, 228, 0.07) inset,
+    0 18px 42px -20px rgba(0, 0, 0, 0.78);
 }
 
 .public-card:hover {
-  @apply shadow-md -translate-y-0.5;
-  border-color: #2563eb;
+  transform: translateY(-4px);
+  border-color: rgba(15, 107, 78, 0.45);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 1) inset,
+    0 24px 48px -20px rgba(15, 107, 78, 0.22),
+    0 6px 18px -6px rgba(176, 77, 22, 0.12);
 }
 
 .dark .public-card:hover {
-  border-color: #3b82f6;
-  box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.4), 0 0 0 1px #3b82f6;
+  border-color: rgba(62, 166, 129, 0.48);
+  box-shadow:
+    0 1px 0 rgba(110, 197, 164, 0.15) inset,
+    0 26px 52px -20px rgba(0, 0, 0, 0.88),
+    0 0 0 1px rgba(62, 166, 129, 0.22);
 }
 
-/* Card with solid colored top accent — use with data-accent="red|blue|amber|indigo|emerald|purple" */
+/* Card top jewel ribbon accent */
 .public-card-accent {
   position: relative;
   overflow: hidden;
@@ -239,50 +500,51 @@ html.dark {
   top: 0;
   left: 0;
   right: 0;
-  height: 3px;
+  height: 3.5px;
   border-radius: 2px 2px 0 0;
   z-index: 2;
+  background: linear-gradient(90deg, #0f6b4e, #cba232, #b04d16);
 }
 
 .public-card-accent[data-accent="red"]::after {
-  background-color: #dc2626;
+  background: linear-gradient(90deg, #8f3b10, #c96223, #e89c68);
 }
 
 .public-card-accent[data-accent="blue"]::after {
-  background-color: #2563eb;
+  background: linear-gradient(90deg, #073528, #0f6b4e, #3ea681);
 }
 
 .public-card-accent[data-accent="amber"]::after {
-  background-color: #d97706;
+  background: linear-gradient(90deg, #78350f, #d97706, #fbbf24);
 }
 
 .public-card-accent[data-accent="indigo"]::after {
-  background-color: #4f46e5;
+  background: linear-gradient(90deg, #5c3f16, #b1851f, #dcbf5a);
 }
 
 .public-card-accent[data-accent="emerald"]::after {
-  background-color: #059669;
+  background: linear-gradient(90deg, #14522c, #22a352, #7ed99e);
 }
 
 .public-card-accent[data-accent="purple"]::after {
-  background-color: #7c3aed;
+  background: linear-gradient(90deg, #2f3a20, #556a31, #90a563);
 }
 
 .public-card-accent[data-accent="sky"]::after {
-  background-color: #0284c7;
+  background: linear-gradient(90deg, #153c3a, #258d85, #76c7bf);
 }
 
-/* Card with solid colored left accent */
+/* Card with crisp colored left accent bar */
 .public-card-left-accent {
-  border-left: 3px solid transparent;
+  border-left: 3.5px solid transparent;
 }
 
 .public-card-left-accent[data-accent="red"] {
-  border-left-color: #dc2626;
+  border-left-color: #c96223;
 }
 
 .public-card-left-accent[data-accent="blue"] {
-  border-left-color: #2563eb;
+  border-left-color: #0f6b4e;
 }
 
 .public-card-left-accent[data-accent="amber"] {
@@ -290,73 +552,124 @@ html.dark {
 }
 
 .public-card-left-accent[data-accent="indigo"] {
-  border-left-color: #4f46e5;
+  border-left-color: #b1851f;
 }
 
-/* ─── Navigation — Solid Modern Top Bar ─── */
+.public-card-left-accent[data-accent="emerald"] {
+  border-left-color: #22a352;
+}
+
+.public-card-left-accent[data-accent="purple"] {
+  border-left-color: #556a31;
+}
+
+/* ─── Floating Glass Top Navigation ─── */
 .public-nav {
-  @apply sticky top-0 z-40 w-full px-4 sm:px-8 lg:px-12 py-3.5;
-  @apply bg-white dark:bg-slate-900 backdrop-blur-md;
-  @apply border-b border-slate-200 dark:border-slate-800;
-  border-top: 3px solid #2563eb;
-  box-shadow: 0 1px 4px rgb(0 0 0 / 0.05);
+  @apply sticky top-0 z-40 w-full px-4 sm:px-8 lg:px-12 py-3;
+  background: rgba(255, 253, 249, 0.8);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  @apply border-b border-slate-200/80;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.85) inset,
+    0 10px 30px -18px rgba(22, 19, 15, 0.16);
 }
 
 .dark .public-nav {
-  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+  background: rgba(14, 12, 9, 0.82);
+  border-bottom-color: rgba(207, 196, 177, 0.12);
+  box-shadow:
+    0 1px 0 rgba(255, 247, 228, 0.05) inset,
+    0 12px 32px -18px rgba(0, 0, 0, 0.72);
 }
 
 .public-nav-link {
-  @apply text-sm font-semibold text-slate-600 dark:text-slate-300 transition-all duration-200;
-  @apply px-3.5 py-1.5 rounded-lg;
+  @apply relative text-sm font-semibold text-slate-600 dark:text-slate-300 transition-all duration-200;
+  @apply px-3.5 py-2 rounded-xl;
 }
 
 .public-nav-link:hover {
-  @apply text-blue-600 dark:text-blue-400 bg-blue-50/70 dark:bg-blue-950/40;
+  @apply text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/50;
 }
 
 .public-nav-link-active {
-  @apply text-blue-700 dark:text-blue-300 font-bold;
-  @apply bg-blue-50 dark:bg-blue-950/70 border border-blue-200 dark:border-blue-800;
+  @apply text-blue-800 dark:text-blue-200 font-bold;
+  background: linear-gradient(135deg, rgba(15, 107, 78, 0.12), rgba(177, 133, 31, 0.12));
+  border: 1px solid rgba(15, 107, 78, 0.28);
+  box-shadow: 0 2px 10px -4px rgba(15, 107, 78, 0.24);
+}
+
+.dark .public-nav-link-active {
+  background: linear-gradient(135deg, rgba(62, 166, 129, 0.18), rgba(203, 162, 50, 0.12));
+  border-color: rgba(110, 197, 164, 0.34);
 }
 
 /* ─── Eyebrow text ─── */
 .public-eyebrow {
-  letter-spacing: 0.12em;
+  letter-spacing: 0.16em;
 }
 
-/* ─── Solid Title Emphasis (No Gradients) ─── */
+/* ─── Luminous Editorial Title Gradient ─── */
 .public-title-gradient {
-  @apply text-slate-900 dark:text-white font-extrabold;
+  background: linear-gradient(125deg, #073528 0%, #0f6b4e 42%, #b04d16 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
 }
 
-/* ─── Button Solid Hover Micro-Interactions ─── */
+.dark .public-title-gradient {
+  background: linear-gradient(125deg, #d2eee2 0%, #3ea681 45%, #e89c68 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ─── Tactile Primary Button Sheen ─── */
 .btn-shimmer {
   position: relative;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  overflow: hidden;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background-color 0.2s ease;
+}
+
+.btn-shimmer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.26) 50%, transparent 75%);
+  transform: translateX(-110%);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::before {
+  transform: translateX(110%);
 }
 
 .btn-shimmer:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
-/* ─── Solid High-Contrast CTA Banner ─── */
+/* ─── Monumental Jade & Brass CTA Banner ─── */
 .public-cta {
-  @apply relative overflow-hidden rounded-2xl px-8 py-12 sm:px-12 sm:py-14 text-center;
-  @apply bg-slate-900 dark:bg-[#0c1222];
-  @apply border-2 border-blue-900/60 shadow-xl;
+  @apply relative overflow-hidden rounded-3xl px-8 py-14 sm:px-14 sm:py-16 text-center;
+  background: linear-gradient(135deg, #07221b 0%, #0b4635 45%, #16130f 100%);
+  border: 1px solid rgba(203, 162, 50, 0.32);
+  box-shadow:
+    0 1px 0 rgba(255, 245, 214, 0.16) inset,
+    0 32px 64px -24px rgba(4, 31, 24, 0.55);
 }
 
-/* ─── Solid Section Divider ─── */
+/* ─── Architectural Section Divider ─── */
 .public-section-divider {
   @apply mx-auto my-14 sm:my-18;
-  width: 80px;
+  width: 96px;
   height: 3px;
-  background-color: #2563eb;
-  border-radius: 2px;
+  background: linear-gradient(90deg, #0f6b4e, #cba232, #b04d16);
+  border-radius: 9999px;
 }
 
-/* ─── Icon ring — solid border ─── */
+/* ─── Icon ring ─── */
 .public-icon-ring {
   @apply relative;
 }
@@ -366,33 +679,85 @@ html.dark {
   position: absolute;
   inset: -3px;
   border-radius: inherit;
-  border: 1.5px solid rgb(148 163 184 / 0.3);
+  border: 1.5px solid rgba(177, 133, 31, 0.32);
   pointer-events: none;
 }
 
 .dark .public-icon-ring::after {
-  border-color: rgb(148 163 184 / 0.15);
+  border-color: rgba(203, 162, 50, 0.24);
 }
 
-/* ─── Photo frame — crisp solid border ─── */
+/* ─── Photo frame ─── */
 .public-photo-frame {
   @apply relative overflow-hidden bg-slate-100 dark:bg-slate-800;
-  box-shadow: 0 4px 12px rgb(0 0 0 / 0.08);
+  box-shadow:
+    0 10px 24px -10px rgba(22, 19, 15, 0.26),
+    0 0 0 1px rgba(177, 133, 31, 0.18);
 }
 
 .dark .public-photo-frame {
-  box-shadow: 0 4px 14px rgb(0 0 0 / 0.35);
+  box-shadow:
+    0 12px 28px -10px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(203, 162, 50, 0.2);
 }
 
-/* ─── Solid Filter Pill ─── */
+/* ─── Filter Pill ─── */
 .public-filter-pill {
-  @apply absolute inset-0 rounded-full;
-  @apply bg-blue-600 shadow-md shadow-blue-600/20;
+  @apply absolute inset-0 rounded-full shadow-md;
+  background: linear-gradient(135deg, #0f6b4e, #094332);
   z-index: -1;
+}
+
+/* ─── Decorative 3D Tilt Glare Overlay ─── */
+.tilt-glare {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 20;
+  mix-blend-mode: soft-light;
+}
+
+.group\/tilt:hover .tilt-glare {
+  opacity: 1;
+}
+
+/* ─── Subtle Corner Brackets for Editorial Cards ─── */
+.corner-ornament {
+  position: relative;
+}
+
+.corner-ornament::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 14px;
+  height: 14px;
+  border-top: 1.5px solid rgba(177, 133, 31, 0.4);
+  border-right: 1.5px solid rgba(177, 133, 31, 0.4);
+  border-radius: 0 6px 0 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 5;
+}
+
+.corner-ornament:hover::before {
+  opacity: 1;
 }
 
 /* Hide default browser password reveal icon */
 input[type="password"]::-ms-reveal,
 input[type="password"]::-ms-clear {
   display: none;
+}
+
+/* Print safety */
+@media print {
+  .no-print-3d {
+    display: none !important;
+  }
 }

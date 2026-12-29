@@ -7,6 +7,7 @@ import {
     HelpCircle
 } from 'lucide-react';
 import MCDOLogo from '../../../Images/mcdologs.jpg';
+import { Scroll3DCanvas } from '../../Components/Public/Scroll3D';
 
 const TRANSLATIONS = {
     en: {
@@ -103,11 +104,13 @@ export default function Inactive({ code, status = 'inactive', title, message, qr
     };
 
     return (
-        <div className="min-h-screen bg-slate-50 flex flex-col font-sans text-slate-800 selection:bg-blue-100 selection:text-blue-900">
+        <div className="min-h-screen relative overflow-x-clip bg-slate-50 flex flex-col font-sans text-slate-800 selection:bg-blue-100 selection:text-blue-900">
+            <Scroll3DCanvas variant="dashboard" />
             <Head title={`${pageTitle} — LGU-OPOL MCDO`} />
 
             {/* Top Navigation Header */}
-            <header className="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+            <header className="bg-white/85 backdrop-blur-xl border-b border-slate-200/80 sticky top-0 z-30 shadow-sm">
+                <div className="h-[3px] w-full" style={{ background: 'linear-gradient(90deg, #0f6b4e, #cba232, #b04d16)' }} />
                 <div className="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                         <div className="p-1 bg-slate-50 rounded-xl border border-slate-200 shrink-0">
@@ -142,7 +145,7 @@ export default function Inactive({ code, status = 'inactive', title, message, qr
             </header>
 
             {/* Main Content Area */}
-            <main className="flex-1 max-w-3xl w-full mx-auto px-4 py-10 flex flex-col justify-center">
+            <main className="relative z-10 flex-1 max-w-3xl w-full mx-auto px-4 py-10 flex flex-col justify-center">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}

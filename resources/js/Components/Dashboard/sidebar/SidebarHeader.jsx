@@ -45,7 +45,7 @@ function SidebarHeader({ collapsed }) {
                             <h1 className="font-outfit text-[15px] font-extrabold tracking-tight text-white truncate">
                                 MCDO OPOL
                             </h1>
-                            <span className="px-1.5 py-0.5 text-[8.5px] font-extrabold uppercase tracking-wider bg-gradient-to-r from-red-600 to-rose-600 text-white rounded shadow-sm shadow-red-600/30 border border-red-500/40">
+                            <span className="px-1.5 py-0.5 text-[8.5px] font-extrabold uppercase tracking-wider bg-gradient-to-r from-red-600 to-red-500 text-white rounded shadow-sm shadow-red-600/30 border border-red-400/40">
                                 LGU
                             </span>
                         </div>

@@ -59,7 +59,7 @@ export default function ConfirmDialog({
                         animate={{ opacity: 1, scale: 1, y: 0 }}
                         exit={reducedMotion ? {} : { opacity: 0, scale: 0.96, y: 8 }}
                         transition={{ duration: 0.25, ease: 'easeInOut' }}
-                        className="relative w-full max-w-md overflow-hidden rounded-2xl border border-white/15 bg-white shadow-2xl shadow-blue-950/30 dark:bg-[#101522]"
+                        className="relative w-full max-w-md overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/70 bg-white shadow-2xl shadow-blue-950/30 dark:bg-slate-900"
                     >
                         <div className="relative overflow-hidden p-6">
                             <div className="absolute -right-10 -top-12 h-32 w-32 rounded-full bg-blue-500/15 blur-2xl" />

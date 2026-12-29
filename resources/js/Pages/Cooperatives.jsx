@@ -29,6 +29,7 @@ import PublicLayout from '../Components/Public/PublicLayout';
 import PageHeader from '../Components/Public/PageHeader';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
+import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 // ── Official Cooperatives Registry of Opol ──
@@ -365,6 +366,7 @@ export default function Cooperatives() {
                 <AnimatedGrid className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-10 sm:mb-12">
                     {STAT_ITEMS.map(({ label, value, icon: Icon, accent, tag }) => (
                         <AnimatedItem key={label}>
+                            <Tilt3DCard maxTilt={7}>
                             <article className="public-card public-card-accent p-4 sm:p-5 h-full flex flex-col justify-between" data-accent={accent}>
                                 <div>
                                     <div className="flex items-center justify-between gap-2 mb-2">
@@ -383,6 +385,7 @@ export default function Cooperatives() {
                                     {label}
                                 </p>
                             </article>
+                            </Tilt3DCard>
                         </AnimatedItem>
                     ))}
                 </AnimatedGrid>

@@ -3,6 +3,7 @@ import { Head, router } from '@inertiajs/react';
 import { motion, AnimatePresence } from 'framer-motion';
 import DashboardLayout from '../../Components/Dashboard/layout/DashboardLayout';
 import { useTheme } from '../../hooks/useTheme';
+import { Tilt3DCard } from '../../Components/Public/Scroll3D';
 import {
     BuildingOffice2Icon,
     MagnifyingGlassIcon,
@@ -72,19 +73,21 @@ const OPOL_BARANGAYS = [
 ];
 
 const StatCard = ({ title, value, subtitle, icon: Icon, colorClass }) => (
+    <Tilt3DCard maxTilt={6}>
     <motion.div
         whileHover={{ y: -3 }}
-        className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 p-5 shadow-sm relative overflow-hidden flex items-center justify-between"
+        className="dashboard-card h-full relative overflow-hidden flex items-center justify-between"
     >
         <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">{title}</p>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">{value}</h3>
+            <h3 className="font-outfit text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight tabular-nums">{value}</h3>
             <p className={`text-xs font-medium mt-1 ${colorClass}`}>{subtitle}</p>
         </div>
-        <div className={`p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 ${colorClass}`}>
+        <div className={`p-3.5 rounded-xl bg-slate-100/80 dark:bg-slate-800 border border-slate-200/60 dark:border-slate-700/60 ${colorClass}`}>
             <Icon className="w-7 h-7" />
         </div>
     </motion.div>
+    </Tilt3DCard>
 );
 
 const ComplianceBadge = ({ status }) => {
@@ -2163,7 +2166,7 @@ export default function CooperativeProfiling({ profiles = [] }) {
                                 <div
                                     id="printable-report"
                                     className="bg-white text-slate-900 p-6 sm:p-8 max-w-[1120px] mx-auto shadow-xl rounded-xl border border-slate-200 space-y-3.5 font-sans"
-                                    style={{ color: '#0f172a' }}
+                                    style={{ color: '#16130f' }}
                                 >
                                     {/* Print-specific style tag */}
                                     <style>{`
@@ -2189,7 +2192,7 @@ export default function CooperativeProfiling({ profiles = [] }) {
                                                 margin: 0 !important;
                                                 padding: 8px 12px !important;
                                                 background: #ffffff !important;
-                                                color: #0f172a !important;
+                                                color: #16130f !important;
                                                 box-shadow: none !important;
                                                 border: none !important;
                                                 font-family: ui-sans-serif, system-ui, -apple-system, sans-serif !important;

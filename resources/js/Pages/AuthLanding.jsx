@@ -29,6 +29,7 @@ import PublicLayout from '../Components/Public/PublicLayout';
 import SectionHeading from '../Components/Public/SectionHeading';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
 import CtaBanner from '../Components/Public/CtaBanner';
+import { Scroll3DHeroStage, Tilt3DCard, Parallax3DLayer } from '../Components/Public/Scroll3D';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 const SERVICES = [
@@ -99,7 +100,7 @@ const TEAM = [
         name: 'Mailyn Quiblat',
         role: 'MCDO Designate',
         img: mailynImg,
-        fallback: 'Mailyn+Quiblat&background=1d4ed8',
+        fallback: 'Mailyn+Quiblat&background=0f6b4e',
         tag: 'Office Head',
         featured: true,
         desc: 'Leads municipal cooperative development programs, inter-agency partnerships with CDA, and strategic policy implementation across Opol.',
@@ -114,7 +115,7 @@ const TEAM = [
         name: 'Darline Yasay',
         role: 'MCDO Staff',
         img: darlineImg,
-        fallback: 'Darline+Yasay&background=EF4444',
+        fallback: 'Darline+Yasay&background=b04d16',
         tag: 'Operations & Records',
         featured: false,
         desc: 'Facilitates cooperative registrations, membership assistance, annual compliance document intake, and day-to-day office coordination.',
@@ -250,9 +251,9 @@ export default function AuthLanding() {
                                 </span>
                             </div>
 
-                            <h1 className="font-outfit text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1] mb-6">
+                            <h1 className="font-outfit text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.07] mb-6">
                                 Building Stronger{' '}
-                                <span className="text-blue-600 dark:text-blue-400">Cooperatives</span>{' '}
+                                <span className="public-title-gradient">Cooperatives</span>{' '}
                                 Together
                             </h1>
 
@@ -265,52 +266,59 @@ export default function AuthLanding() {
                             <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-10">
                                 <a
                                     href="/login"
-                                    className="inline-flex items-center gap-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-xl shadow-sm hover:shadow transition-all duration-200 hover:-translate-y-0.5 text-xs uppercase tracking-wider"
+                                    className="btn-shimmer inline-flex items-center gap-2.5 bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-md shadow-blue-900/20 hover:shadow-lg transition-all duration-200 text-xs uppercase tracking-wider"
                                 >
                                     <span>Access Portal</span>
                                     <ArrowRightIcon className="w-4 h-4" />
                                 </a>
                                 <a
                                     href="/contact?subject=pre-registration-seminar"
-                                    className="inline-flex items-center gap-2 font-bold py-3 px-6 rounded-xl bg-red-600 hover:bg-red-700 text-white shadow-sm hover:shadow transition-all duration-200 hover:-translate-y-0.5 text-xs uppercase tracking-wider"
+                                    className="btn-shimmer inline-flex items-center gap-2 font-bold py-3.5 px-6 rounded-xl bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-600 text-white shadow-md shadow-red-900/20 hover:shadow-lg transition-all duration-200 text-xs uppercase tracking-wider"
                                 >
                                     <span>Request PMES Seminar</span>
                                     <ArrowRightIcon className="w-4 h-4" />
                                 </a>
                                 <a
                                     href="#services"
-                                    className="inline-flex items-center gap-2 font-bold py-3 px-6 rounded-xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/60 text-slate-700 dark:text-slate-200 hover:border-blue-600 hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-200 text-xs uppercase tracking-wider shadow-sm"
+                                    className="inline-flex items-center gap-2 font-bold py-3.5 px-6 rounded-xl bg-white/85 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/90 dark:border-slate-700/70 text-slate-700 dark:text-slate-200 hover:border-blue-600 hover:text-blue-700 dark:hover:text-blue-300 transition-all duration-200 text-xs uppercase tracking-wider shadow-sm hover:-translate-y-0.5"
                                 >
                                     <span>Explore Services</span>
                                     <ChevronDownIcon className="w-3.5 h-3.5" />
                                 </a>
                             </div>
 
-                            {/* Solid Metric Strip */}
+                            {/* Solid Metric Strip with 3D Interactive Depth */}
                             <div className="grid grid-cols-3 gap-3 sm:gap-4 border-t border-slate-200/80 dark:border-slate-800 pt-6">
-                                <div className="public-card public-card-accent p-3 sm:p-4 text-center" data-accent="blue">
-                                    <p className="font-outfit text-2xl sm:text-3xl font-extrabold text-blue-600 dark:text-blue-400">14</p>
-                                    <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Barangays Served</p>
-                                </div>
-                                <div className="public-card public-card-accent p-3 sm:p-4 text-center" data-accent="red">
-                                    <p className="font-outfit text-2xl sm:text-3xl font-extrabold text-red-600 dark:text-red-400">4</p>
-                                    <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Core Programs</p>
-                                </div>
-                                <div className="public-card public-card-accent p-3 sm:p-4 text-center" data-accent="blue">
-                                    <p className="font-outfit text-2xl sm:text-3xl font-extrabold text-blue-600 dark:text-blue-400">100%</p>
-                                    <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Free Consultation</p>
-                                </div>
+                                <Tilt3DCard maxTilt={8}>
+                                    <div className="public-card public-card-accent p-3.5 sm:p-4 text-center h-full" data-accent="blue">
+                                        <p className="font-outfit text-2xl sm:text-3xl font-extrabold text-blue-700 dark:text-blue-400">14</p>
+                                        <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Barangays Served</p>
+                                    </div>
+                                </Tilt3DCard>
+                                <Tilt3DCard maxTilt={8}>
+                                    <div className="public-card public-card-accent p-3.5 sm:p-4 text-center h-full" data-accent="red">
+                                        <p className="font-outfit text-2xl sm:text-3xl font-extrabold text-red-600 dark:text-red-400">4</p>
+                                        <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Core Programs</p>
+                                    </div>
+                                </Tilt3DCard>
+                                <Tilt3DCard maxTilt={8}>
+                                    <div className="public-card public-card-accent p-3.5 sm:p-4 text-center h-full" data-accent="indigo">
+                                        <p className="font-outfit text-2xl sm:text-3xl font-extrabold text-indigo-700 dark:text-indigo-400">100%</p>
+                                        <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Free Consultation</p>
+                                    </div>
+                                </Tilt3DCard>
                             </div>
                         </motion.div>
 
-                        {/* Right Column: Municipal Digital Gateway & Quick Action Hub */}
+                        {/* Right Column: Scroll-Linked 3D Municipal Digital Gateway Stage */}
                         <motion.div
-                            initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5, delay: 0.1, ease: 'easeOut' }}
+                            initial={reducedMotion ? false : { opacity: 0, y: 20, rotateY: -8 }}
+                            animate={{ opacity: 1, y: 0, rotateY: 0 }}
+                            transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
                             className="lg:col-span-5"
                         >
-                            <div className="public-card public-card-accent shadow-md overflow-hidden" data-accent="blue">
+                            <Scroll3DHeroStage>
+                            <div className="public-card public-card-accent shadow-2xl overflow-hidden" data-accent="blue">
                                 {/* Card Header Strip */}
                                 <div className="bg-slate-900 px-5 py-3.5 flex items-center justify-between border-b border-slate-800">
                                     <div className="flex items-center gap-2">
@@ -386,6 +394,7 @@ export default function AuthLanding() {
                                     </div>
                                 </div>
                             </div>
+                            </Scroll3DHeroStage>
                         </motion.div>
                     </div>
                 </section>
@@ -540,7 +549,8 @@ export default function AuthLanding() {
 
                         {/* Executive Leader Spotlight Card */}
                         <AnimatedSection className="mb-8">
-                            <div className="public-card public-card-accent p-6 sm:p-8 max-w-4xl mx-auto shadow-sm" data-accent="blue">
+                            <Tilt3DCard maxTilt={3} className="max-w-4xl mx-auto">
+                            <div className="public-card public-card-accent p-6 sm:p-8 shadow-md" data-accent="blue">
                                 <div className="flex flex-col md:flex-row items-center md:items-start gap-6 sm:gap-8">
                                     <div className="w-32 sm:w-36 h-44 shrink-0 rounded-2xl overflow-hidden public-photo-frame border border-slate-200/80 dark:border-slate-700/60 shadow-sm">
                                         <img
@@ -579,6 +589,7 @@ export default function AuthLanding() {
                                     </div>
                                 </div>
                             </div>
+                            </Tilt3DCard>
                         </AnimatedSection>
 
                         {/* Staff Directory Grid (3-Column Balanced Layout) */}
@@ -639,57 +650,57 @@ export default function AuthLanding() {
                             description="Our official mandate as defined by the Local Government of Opol — your guide to the services and responsibilities of the MCDO."
                         />
 
-                        {/* Premium Charter Card — Red & White Theme */}
+                        {/* Premium Charter Card — Imperial Jade & Antique Champagne Gold Ceremonial Theme */}
+                        <Tilt3DCard maxTilt={2.5}>
                         <div
                             className="relative rounded-3xl overflow-hidden shadow-2xl"
                             style={{
-                                background: '#ffffff',
-                                border: '1px solid rgba(185,28,28,0.2)',
-                                boxShadow: '0 25px 60px rgba(185,28,28,0.15), 0 8px 24px rgba(0,0,0,0.08)',
+                                background: 'linear-gradient(180deg, #fffdf8 0%, #f8f3e6 100%)',
+                                border: '1px solid rgba(177,133,31,0.34)',
+                                boxShadow: '0 30px 70px -18px rgba(7,53,40,0.28), 0 10px 26px -10px rgba(176,77,22,0.12)',
                             }}
                         >
-                            {/* Red corner ornaments */}
-                            <div className="absolute top-5 left-5 w-9 h-9 pointer-events-none" style={{ borderTop: '2.5px solid #dc2626', borderLeft: '2.5px solid #dc2626', borderRadius: '6px 0 0 0' }} />
-                            <div className="absolute top-5 right-5 w-9 h-9 pointer-events-none" style={{ borderTop: '2.5px solid #dc2626', borderRight: '2.5px solid #dc2626', borderRadius: '0 6px 0 0' }} />
-                            <div className="absolute bottom-5 left-5 w-9 h-9 pointer-events-none" style={{ borderBottom: '2.5px solid #dc2626', borderLeft: '2.5px solid #dc2626', borderRadius: '0 0 0 6px' }} />
-                            <div className="absolute bottom-5 right-5 w-9 h-9 pointer-events-none" style={{ borderBottom: '2.5px solid #dc2626', borderRight: '2.5px solid #dc2626', borderRadius: '0 0 6px 0' }} />
+                            {/* Engraved gold & jade corner ornaments */}
+                            <div className="absolute top-5 left-5 w-10 h-10 pointer-events-none z-10" style={{ borderTop: '2.5px solid #b1851f', borderLeft: '2.5px solid #b1851f', borderRadius: '6px 0 0 0' }} />
+                            <div className="absolute top-5 right-5 w-10 h-10 pointer-events-none z-10" style={{ borderTop: '2.5px solid #b1851f', borderRight: '2.5px solid #b1851f', borderRadius: '0 6px 0 0' }} />
+                            <div className="absolute bottom-5 left-5 w-10 h-10 pointer-events-none z-10" style={{ borderBottom: '2.5px solid #b1851f', borderLeft: '2.5px solid #b1851f', borderRadius: '0 0 0 6px' }} />
+                            <div className="absolute bottom-5 right-5 w-10 h-10 pointer-events-none z-10" style={{ borderBottom: '2.5px solid #b1851f', borderRight: '2.5px solid #b1851f', borderRadius: '0 0 6px 0' }} />
 
-                            {/* Subtle red dot texture on white */}
-                            <div className="absolute inset-0 pointer-events-none opacity-[0.03]"
+                            {/* Subtle botanical brass dot texture */}
+                            <div className="absolute inset-0 pointer-events-none opacity-[0.04]"
                                 style={{
-                                    backgroundImage: 'radial-gradient(circle, #dc2626 1px, transparent 1px)',
+                                    backgroundImage: 'radial-gradient(circle, #0f6b4e 1px, transparent 1px)',
                                     backgroundSize: '24px 24px',
                                 }}
                             />
 
-                            {/* TOP CRIMSON HEADER BAR */}
+                            {/* TOP IMPERIAL JADE HEADER BAR */}
                             <div
-                                className="relative px-6 sm:px-10 py-5 text-center"
+                                className="relative px-6 sm:px-10 py-6 text-center"
                                 style={{
-                                    background: 'linear-gradient(135deg, #7f1d1d 0%, #b91c1c 40%, #dc2626 60%, #b91c1c 80%, #7f1d1d 100%)',
+                                    background: 'linear-gradient(135deg, #041f18 0%, #094332 38%, #0f6b4e 58%, #094332 80%, #041f18 100%)',
                                 }}
                             >
-                                {/* Decorative thin white lines */}
-                                <div style={{ height: '1px', background: 'rgba(255,255,255,0.25)', marginBottom: '8px' }} />
-                                <p className="text-[10px] font-extrabold uppercase tracking-[0.3em] text-white/90">
+                                <div style={{ height: '1px', background: 'linear-gradient(90deg, transparent, rgba(203,162,50,0.65), transparent)', marginBottom: '10px' }} />
+                                <p className="text-[10px] font-extrabold uppercase tracking-[0.32em] text-amber-100">
                                     Republic of the Philippines
                                 </p>
-                                <p className="text-xs font-semibold text-white/75 mt-1">
+                                <p className="text-xs font-semibold text-white/80 mt-1">
                                     Municipality of Opol, Misamis Oriental
                                 </p>
-                                <div style={{ height: '1px', background: 'rgba(255,255,255,0.25)', marginTop: '8px' }} />
+                                <div style={{ height: '1px', background: 'linear-gradient(90deg, transparent, rgba(203,162,50,0.65), transparent)', marginTop: '10px' }} />
                             </div>
 
-                            {/* CHARTER BODY — white background */}
-                            <div className="relative px-6 sm:px-14 pt-10 pb-6 bg-white">
+                            {/* CHARTER BODY — warm ceremonial parchment */}
+                            <div className="relative px-6 sm:px-14 pt-10 pb-8 bg-transparent">
                                 {/* Logo + Title Block */}
                                 <div className="flex flex-col items-center mb-8">
-                                    {/* Logo with red ring */}
+                                    {/* Logo with champagne brass & jade ring */}
                                     <div
                                         className="mb-6 shadow-xl rounded-full"
                                         style={{
                                             padding: '4px',
-                                            background: 'linear-gradient(135deg, #7f1d1d, #dc2626, #ef4444, #dc2626, #7f1d1d)',
+                                            background: 'linear-gradient(135deg, #073528, #cba232, #0f6b4e, #b04d16, #073528)',
                                             borderRadius: '9999px',
                                         }}
                                     >
@@ -702,22 +713,22 @@ export default function AuthLanding() {
                                         </div>
                                     </div>
 
-                                    {/* Double red rule + Title */}
+                                    {/* Engraved brass rule + Ceremonial Serif Title */}
                                     <div className="w-full text-center">
-                                        <div style={{ height: '2px', background: 'linear-gradient(90deg, transparent, #dc2626, transparent)' }} className="mb-1" />
-                                        <div style={{ height: '1px', background: 'linear-gradient(90deg, transparent, #dc2626 40%, transparent)' }} className="mb-5" />
+                                        <div style={{ height: '2px', background: 'linear-gradient(90deg, transparent, #0f6b4e, #cba232, #0f6b4e, transparent)' }} className="mb-1" />
+                                        <div style={{ height: '1px', background: 'linear-gradient(90deg, transparent, #b1851f 50%, transparent)' }} className="mb-5" />
                                         <h2
-                                            className="font-outfit text-3xl sm:text-4xl font-extrabold tracking-wide uppercase"
+                                            className="font-serif-editorial text-3xl sm:text-5xl font-bold tracking-wide uppercase"
                                             style={{
-                                                color: '#b91c1c',
-                                                letterSpacing: '0.08em',
-                                                textShadow: '0 2px 8px rgba(185,28,28,0.12)',
+                                                color: '#094332',
+                                                letterSpacing: '0.06em',
+                                                textShadow: '0 2px 10px rgba(15,107,78,0.12)',
                                             }}
                                         >
                                             Citizen's Charter
                                         </h2>
-                                        <div style={{ height: '1px', background: 'linear-gradient(90deg, transparent, #dc2626 40%, transparent)' }} className="mt-5 mb-1" />
-                                        <div style={{ height: '2px', background: 'linear-gradient(90deg, transparent, #dc2626, transparent)' }} />
+                                        <div style={{ height: '1px', background: 'linear-gradient(90deg, transparent, #b1851f 50%, transparent)' }} className="mt-5 mb-1" />
+                                        <div style={{ height: '2px', background: 'linear-gradient(90deg, transparent, #0f6b4e, #cba232, #0f6b4e, transparent)' }} />
                                     </div>
                                 </div>
 
@@ -725,8 +736,8 @@ export default function AuthLanding() {
                                 <div className="max-w-3xl mx-auto">
                                     {/* Mandate label */}
                                     <div className="mb-6 flex items-center gap-3">
-                                        <div style={{ width: '4px', height: '28px', background: 'linear-gradient(180deg, #dc2626, #b91c1c)', borderRadius: '4px' }} />
-                                        <h3 className="font-outfit text-base sm:text-lg font-extrabold uppercase tracking-widest text-red-700">
+                                        <div style={{ width: '4px', height: '28px', background: 'linear-gradient(180deg, #b04d16, #cba232)', borderRadius: '4px' }} />
+                                        <h3 className="font-outfit text-base sm:text-lg font-extrabold uppercase tracking-widest text-blue-800">
                                             Mandate:
                                         </h3>
                                     </div>
@@ -743,10 +754,10 @@ export default function AuthLanding() {
                                             'Exercise such other powers and perform such other duties and functions as may be prescribed by law or ordinance.',
                                         ].map((item, i) => (
                                             <li key={i} className="flex items-start gap-4">
-                                                {/* Numbered badge — red circle */}
+                                                {/* Numbered badge — jade & brass seal */}
                                                 <span
-                                                    className="shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-extrabold text-white mt-0.5 shadow-sm"
-                                                    style={{ background: 'linear-gradient(135deg, #b91c1c, #ef4444)' }}
+                                                    className="shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-extrabold text-white mt-0.5 shadow-sm ring-2 ring-amber-200/70"
+                                                    style={{ background: 'linear-gradient(135deg, #073528, #0f6b4e)' }}
                                                 >
                                                     {i + 1}
                                                 </span>
@@ -759,19 +770,20 @@ export default function AuthLanding() {
                                 </div>
                             </div>
 
-                            {/* CRIMSON FOOTER STRIP */}
+                            {/* IMPERIAL JADE FOOTER STRIP */}
                             <div
-                                className="relative px-6 sm:px-14 py-3.5 flex items-center justify-between"
+                                className="relative px-6 sm:px-14 py-4 flex items-center justify-between"
                                 style={{
-                                    background: 'linear-gradient(135deg, #7f1d1d 0%, #b91c1c 40%, #dc2626 60%, #b91c1c 80%, #7f1d1d 100%)',
+                                    background: 'linear-gradient(135deg, #041f18 0%, #094332 42%, #0f6b4e 62%, #094332 82%, #041f18 100%)',
                                 }}
                             >
-                                <p className="text-[11px] italic font-semibold text-white/90">
+                                <p className="text-[11px] italic font-semibold text-amber-100/95">
                                     Committed to Serve with Excellence
                                 </p>
-                                <p className="text-[11px] font-bold text-white/80">2025</p>
+                                <p className="text-[11px] font-mono font-bold text-amber-200/85">2025</p>
                             </div>
                         </div>
+                        </Tilt3DCard>
 
                         {/* Link to Services page checklist */}
                         <div className="mt-8 flex justify-center">
@@ -819,13 +831,15 @@ export default function AuthLanding() {
                                 </div>
                             </div>
                             <div className="lg:col-span-5">
-                                <div className="rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-700/60 shadow-lg bg-slate-100 dark:bg-slate-800">
-                                    <img
-                                        src={bagOngOpol}
-                                        alt="Bag-ong Opol"
-                                        className="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
-                                    />
-                                </div>
+                                <Parallax3DLayer distance={18} tilt={4}>
+                                    <div className="rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-700/60 shadow-2xl bg-slate-100 dark:bg-slate-800">
+                                        <img
+                                            src={bagOngOpol}
+                                            alt="Bag-ong Opol"
+                                            className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
+                                        />
+                                    </div>
+                                </Parallax3DLayer>
                             </div>
                         </div>
                     </div>

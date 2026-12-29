@@ -36,6 +36,7 @@ import {
 import PublicLayout from '../Components/Public/PublicLayout';
 import PageHeader from '../Components/Public/PageHeader';
 import AnimatedSection, { AnimatedGrid, AnimatedItem } from '../Components/Public/AnimatedSection';
+import { Tilt3DCard } from '../Components/Public/Scroll3D';
 
 // ── 14 Barangays of Municipality of Opol ──
 const OPOL_BARANGAYS = [
@@ -465,6 +466,7 @@ export default function Contact({ initialSubject = '' }) {
                 <AnimatedGrid className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mb-10 sm:mb-12">
                     {/* Card 1: Visit Us */}
                     <AnimatedItem>
+                        <Tilt3DCard maxTilt={6}>
                         <article className="public-card public-card-accent p-5 sm:p-6 text-center h-full flex flex-col justify-between" data-accent="red">
                             <div>
                                 <div className="w-13 h-13 rounded-2xl bg-red-100 text-red-600 dark:bg-red-500/15 dark:text-red-400 flex items-center justify-center mx-auto mb-4 ring-1 ring-red-200/60 dark:ring-red-500/20">
@@ -490,10 +492,12 @@ export default function Contact({ initialSubject = '' }) {
                                 </a>
                             </div>
                         </article>
+                        </Tilt3DCard>
                     </AnimatedItem>
 
                     {/* Card 2: Call Us */}
                     <AnimatedItem>
+                        <Tilt3DCard maxTilt={6}>
                         <article className="public-card public-card-accent p-5 sm:p-6 text-center h-full flex flex-col justify-between" data-accent="blue">
                             <div>
                                 <div className="w-13 h-13 rounded-2xl bg-blue-100 text-blue-600 dark:bg-blue-500/15 dark:text-blue-400 flex items-center justify-center mx-auto mb-4 ring-1 ring-blue-200/60 dark:ring-blue-500/20">
@@ -533,10 +537,12 @@ export default function Contact({ initialSubject = '' }) {
                                 Globe & Smart mobile lines
                             </div>
                         </article>
+                        </Tilt3DCard>
                     </AnimatedItem>
 
                     {/* Card 3: Email Us */}
                     <AnimatedItem>
+                        <Tilt3DCard maxTilt={6}>
                         <article className="public-card public-card-accent p-5 sm:p-6 text-center h-full flex flex-col justify-between" data-accent="indigo">
                             <div>
                                 <div className="w-13 h-13 rounded-2xl bg-indigo-100 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400 flex items-center justify-center mx-auto mb-4 ring-1 ring-indigo-200/60 dark:ring-indigo-500/20">
@@ -564,10 +570,12 @@ export default function Contact({ initialSubject = '' }) {
                                 Reply within 1–2 business days
                             </div>
                         </article>
+                        </Tilt3DCard>
                     </AnimatedItem>
 
                     {/* Card 4: Office Status & Live Time */}
                     <AnimatedItem>
+                        <Tilt3DCard maxTilt={6}>
                         <article className="public-card public-card-accent p-5 sm:p-6 text-center h-full flex flex-col justify-between" data-accent="emerald">
                             <div>
                                 <div className="w-13 h-13 rounded-2xl bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-400 flex items-center justify-center mx-auto mb-4 ring-1 ring-emerald-200/60 dark:ring-emerald-500/20">
@@ -588,6 +596,7 @@ export default function Contact({ initialSubject = '' }) {
                                 PHT: {phtStatus.timeString} (No Noon Break)
                             </div>
                         </article>
+                        </Tilt3DCard>
                     </AnimatedItem>
                 </AnimatedGrid>
 

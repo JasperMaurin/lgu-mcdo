@@ -3,12 +3,13 @@ import { motion } from 'framer-motion';
 import { Bar, BarChart, CartesianGrid, Cell, Line, LineChart, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import { BellAlertIcon, ChartBarIcon, CheckCircleIcon, ClipboardDocumentCheckIcon, EllipsisVerticalIcon, MagnifyingGlassIcon, StarIcon, UserGroupIcon } from '@heroicons/react/24/outline';
 import { useToast } from '../Dashboard/ui/Toast';
+import { Tilt3DCard } from '../Public/Scroll3D';
 
-const stats = [['Total Feedback', '1,248', ChartBarIcon, 'text-blue-600 bg-blue-50 dark:bg-blue-500/10'], ['Pending Feedback', '84', ClipboardDocumentCheckIcon, 'text-amber-600 bg-amber-50 dark:bg-amber-500/10'], ['Under Review', '39', ChartBarIcon, 'text-violet-600 bg-violet-50 dark:bg-violet-500/10'], ['Resolved Feedback', '1,056', CheckCircleIcon, 'text-emerald-600 bg-emerald-50 dark:bg-emerald-500/10'], ['Average Rating', '4.7', StarIcon, 'text-red-600 bg-red-50 dark:bg-red-500/10'], ['Registered Farmers', '3,482', UserGroupIcon, 'text-blue-600 bg-blue-50 dark:bg-blue-500/10'], ['Cooperative Members', '1,896', UserGroupIcon, 'text-violet-600 bg-violet-50 dark:bg-violet-500/10'], ['Associations', '62', UserGroupIcon, 'text-emerald-600 bg-emerald-50 dark:bg-emerald-500/10']];
+const stats = [['Total Feedback', '1,248', ChartBarIcon, 'text-blue-600 bg-blue-50 dark:bg-blue-500/10'], ['Pending Feedback', '84', ClipboardDocumentCheckIcon, 'text-amber-600 bg-amber-50 dark:bg-amber-500/10'], ['Under Review', '39', ChartBarIcon, 'text-indigo-600 bg-indigo-50 dark:bg-indigo-500/10'], ['Resolved Feedback', '1,056', CheckCircleIcon, 'text-emerald-600 bg-emerald-50 dark:bg-emerald-500/10'], ['Average Rating', '4.7', StarIcon, 'text-red-600 bg-red-50 dark:bg-red-500/10'], ['Registered Farmers', '3,482', UserGroupIcon, 'text-blue-600 bg-blue-50 dark:bg-blue-500/10'], ['Cooperative Members', '1,896', UserGroupIcon, 'text-indigo-600 bg-indigo-50 dark:bg-indigo-500/10'], ['Associations', '62', UserGroupIcon, 'text-emerald-600 bg-emerald-50 dark:bg-emerald-500/10']];
 const rows = [{ticket:'MCDO-2026-0148', name:'Maria L. Santos', category:'Training & Seminars', subject:'Request for financial literacy training', status:'Pending', priority:'High'}, {ticket:'MCDO-2026-0147', name:'San Roque MPC', category:'Registration', subject:'Cooperative registration follow-up', status:'Under Review', priority:'Medium'}, {ticket:'MCDO-2026-0146', name:'Carlos B. Reyes', category:'Financial Assistance', subject:'Inquiry about loan requirements', status:'Resolved', priority:'Low'}, {ticket:'MCDO-2026-0145', name:'Opol Farmers Association', category:'Complaint', subject:'Delayed certificate processing', status:'Under Review', priority:'High'}];
 const trend = [{month:'Feb',feedback:102},{month:'Mar',feedback:139},{month:'Apr',feedback:118},{month:'May',feedback:164},{month:'Jun',feedback:151},{month:'Jul',feedback:188}];
-const category = [{name:'Programs',value:34,color:'#2563eb'},{name:'Registration',value:22,color:'#7c3aed'},{name:'Assistance',value:19,color:'#dc2626'},{name:'Others',value:25,color:'#94a3b8'}];
-const statusClass = {Pending:'bg-amber-100 text-amber-800 dark:bg-amber-500/15 dark:text-amber-300','Under Review':'bg-violet-100 text-violet-800 dark:bg-violet-500/15 dark:text-violet-300',Resolved:'bg-emerald-100 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-300'};
+const category = [{name:'Programs',value:34,color:'#0f6b4e'},{name:'Registration',value:22,color:'#b1851f'},{name:'Assistance',value:19,color:'#c96223'},{name:'Others',value:25,color:'#9a8e7c'}];
+const statusClass = {Pending:'bg-amber-100 text-amber-800 dark:bg-amber-500/15 dark:text-amber-300','Under Review':'bg-indigo-100 text-indigo-800 dark:bg-indigo-500/15 dark:text-indigo-300',Resolved:'bg-emerald-100 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-300'};
 
 export default function FeedbackDashboard() {
     const { addToast } = useToast();
@@ -28,53 +29,59 @@ export default function FeedbackDashboard() {
 
     return (
         <div className="mx-auto max-w-[1600px] space-y-6">
-            <section className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-800 to-blue-600 p-7 text-white shadow-xl">
-                <div className="absolute -right-8 -top-12 h-52 w-52 rounded-full bg-red-500/25 blur-3xl" />
-                <p className="text-sm font-semibold text-blue-100">MCDO FEEDBACK MANAGEMENT SYSTEM</p>
-                <div className="mt-2 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <Tilt3DCard maxTilt={2.5}>
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-blue-950 via-blue-800 to-slate-900 p-7 sm:p-8 text-white shadow-2xl border border-indigo-400/25">
+                <div className="absolute top-0 left-0 right-0 h-[3px]" style={{ background: 'linear-gradient(90deg, #3ea681, #cba232, #dd7b3c)' }} />
+                <div className="absolute -right-8 -top-12 h-56 w-56 rounded-full bg-red-500/25 blur-3xl" />
+                <div className="absolute -left-8 -bottom-12 h-48 w-48 rounded-full bg-indigo-400/15 blur-3xl" />
+                <p className="relative text-xs font-extrabold uppercase tracking-[0.18em] text-indigo-200">MCDO FEEDBACK MANAGEMENT SYSTEM</p>
+                <div className="relative mt-2 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
                     <div>
-                        <h1 className="text-3xl font-bold">Good morning, Administrator</h1>
-                        <p className="mt-2 text-blue-100">Track, resolve, and improve constituent experiences across cooperative services.</p>
+                        <h1 className="font-outfit text-3xl sm:text-4xl font-extrabold tracking-tight">Good morning, Administrator</h1>
+                        <p className="mt-2 text-blue-100/90">Track, resolve, and improve constituent experiences across cooperative services.</p>
                     </div>
                 </div>
             </section>
+            </Tilt3DCard>
 
             <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
                 {stats.map(([title, value, Icon, style]) => (
-                    <motion.article whileHover={{ y: -3 }} key={title} className="rounded-2xl border border-slate-200/70 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+                    <Tilt3DCard key={title} maxTilt={6}>
+                    <motion.article whileHover={{ y: -3 }} className="dashboard-card h-full">
                         <div className="flex justify-between">
                             <div>
-                                <p className="text-sm text-slate-500">{title}</p>
-                                <p className="mt-2 text-2xl font-bold">{value}</p>
-                                <p className="mt-1 text-xs text-slate-500">Updated this month</p>
+                                <p className="text-sm text-slate-500 dark:text-slate-400">{title}</p>
+                                <p className="font-outfit mt-2 text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">{value}</p>
+                                <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Updated this month</p>
                             </div>
-                            <span className={`h-fit rounded-xl p-3 ${style}`}>
+                            <span className={`h-fit rounded-xl p-3 border border-slate-200/50 dark:border-slate-700/50 ${style}`}>
                                 <Icon className="h-5 w-5" />
                             </span>
                         </div>
                     </motion.article>
+                    </Tilt3DCard>
                 ))}
             </section>
 
             <section className="grid gap-6 xl:grid-cols-3">
-                <article className="rounded-2xl border border-slate-200/70 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 xl:col-span-2">
-                    <h2 className="font-bold">Monthly Feedback Trend</h2>
-                    <p className="mb-4 text-sm text-slate-500">Feedback submissions over the last six months</p>
+                <article className="dashboard-card xl:col-span-2">
+                    <h2 className="font-outfit font-bold text-lg text-slate-900 dark:text-white">Monthly Feedback Trend</h2>
+                    <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">Feedback submissions over the last six months</p>
                     <div className="h-64">
                         <ResponsiveContainer>
                             <LineChart data={trend}>
-                                <CartesianGrid strokeDasharray="3 3" vertical={false} />
-                                <XAxis dataKey="month" />
-                                <YAxis />
-                                <Tooltip />
-                                <Line dataKey="feedback" stroke="#2563eb" strokeWidth={3} />
+                                <CartesianGrid strokeDasharray="3 3" stroke="rgba(154,142,124,0.22)" vertical={false} />
+                                <XAxis dataKey="month" stroke="#9a8e7c" fontSize={12} />
+                                <YAxis stroke="#9a8e7c" fontSize={12} />
+                                <Tooltip contentStyle={{ borderRadius: '12px', border: '1px solid rgba(177,133,31,0.25)', backgroundColor: '#16130f', color: '#f8f5ef' }} />
+                                <Line dataKey="feedback" stroke="#0f6b4e" strokeWidth={3} dot={{ r: 4, fill: '#cba232', stroke: '#0f6b4e', strokeWidth: 2 }} activeDot={{ r: 6, fill: '#c96223' }} />
                             </LineChart>
                         </ResponsiveContainer>
                     </div>
                 </article>
 
-                <article className="rounded-2xl border border-slate-200/70 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                    <h2 className="font-bold">Feedback by Category</h2>
+                <article className="dashboard-card">
+                    <h2 className="font-outfit font-bold text-lg text-slate-900 dark:text-white">Feedback by Category</h2>
                     <div className="h-52">
                         <ResponsiveContainer>
                             <PieChart>
@@ -159,7 +166,7 @@ export default function FeedbackDashboard() {
                         </p>
                     </article>
 
-                    <article className="rounded-2xl bg-slate-900 p-5 text-white">
+                    <article className="rounded-2xl bg-gradient-to-br from-blue-950 via-slate-900 to-red-950/90 border border-indigo-400/25 p-5 text-white shadow-xl">
                         <h2 className="font-bold">Quick Actions</h2>
                         <div className="mt-4 grid grid-cols-2 gap-3">
                             {['View Feedback', 'Add Announcement', 'Generate Report'].map(label => (

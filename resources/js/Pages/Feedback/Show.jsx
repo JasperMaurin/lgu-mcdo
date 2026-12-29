@@ -8,6 +8,7 @@ import {
     Volume2, VolumeX
 } from 'lucide-react';
 import MCDOLogo from '../../../Images/mcdologs.jpg';
+import { Scroll3DCanvas, ScrollProgress3D } from '../../Components/Public/Scroll3D';
 
 const TRANSLATIONS = {
     en: {
@@ -545,11 +546,14 @@ export default function FeedbackShow({ code, qrDetails }) {
     }
 
     return (
-        <div className="min-h-screen bg-slate-50 selection:bg-blue-100 selection:text-blue-900" style={{ scrollBehavior: 'smooth' }}>
+        <div className="min-h-screen relative overflow-x-clip bg-slate-50 selection:bg-blue-100 selection:text-blue-900" style={{ scrollBehavior: 'smooth' }}>
+            <ScrollProgress3D showCompass={false} />
+            <Scroll3DCanvas variant="dashboard" />
             <Head title={`Service Feedback — ${qrDetails?.name || code}`} />
 
             {/* Header */}
-            <header className="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+            <header className="bg-white/85 backdrop-blur-xl border-b border-slate-200/80 sticky top-0 z-30 shadow-sm">
+                <div className="h-[3px] w-full" style={{ background: 'linear-gradient(90deg, #0f6b4e, #cba232, #b04d16)' }} />
                 <div className="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
                         <div className="p-1 bg-slate-50 rounded-lg border border-slate-200 shrink-0">
@@ -587,7 +591,7 @@ export default function FeedbackShow({ code, qrDetails }) {
                 </div>
             </header>
 
-            <main className="max-w-2xl mx-auto px-4 py-8">
+            <main className="relative z-10 max-w-2xl mx-auto px-4 py-8">
 
                 {/* Page Title & Read Aloud Header */}
                 <div className="mb-6 flex items-start justify-between gap-4">

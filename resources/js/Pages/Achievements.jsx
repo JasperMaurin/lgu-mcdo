@@ -4,6 +4,7 @@ import SectionHeading from '../Components/Public/SectionHeading';
 import AnimatedSection from '../Components/Public/AnimatedSection';
 import AchievementsShowcase from '../Components/Public/AchievementsShowcase';
 import CtaBanner from '../Components/Public/CtaBanner';
+import { Tilt3DCard } from '../Components/Public/Scroll3D';
 import {
     CalendarDaysIcon,
     MapPinIcon,
@@ -151,7 +152,7 @@ export default function Achievements() {
                     CHRONOLOGICAL MILESTONES ROADMAP STRIP
                    ══════════════════════════════════════════════════════════ */}
                 <AnimatedSection className="max-w-6xl mx-auto mb-14">
-                    <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-xs">
+                    <div className="public-card public-card-accent p-6 sm:p-8 shadow-md" data-accent="blue">
                         <div className="flex items-center justify-between gap-4 mb-6">
                             <div>
                                 <span className="text-[10px] font-extrabold uppercase tracking-wider text-red-600 dark:text-red-400">
@@ -169,10 +170,10 @@ export default function Achievements() {
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                             {TIMELINE_HIGHLIGHTS.map((item, idx) => (
+                                <Tilt3DCard key={idx} maxTilt={6}>
                                 <a
-                                    key={idx}
                                     href={`#${item.id}`}
-                                    className="group p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 bg-slate-50/60 dark:bg-slate-800/40 hover:bg-white dark:hover:bg-slate-800 transition-all duration-200"
+                                    className="group block h-full p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 bg-slate-50/70 dark:bg-slate-800/45 hover:bg-white dark:hover:bg-slate-800 transition-all duration-200 shadow-xs hover:shadow-md"
                                 >
                                     <div className="flex items-center justify-between mb-2">
                                         <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
@@ -190,6 +191,7 @@ export default function Achievements() {
                                         <span className="truncate">{item.venue}</span>
                                     </p>
                                 </a>
+                                </Tilt3DCard>
                             ))}
                         </div>
                     </div>

@@ -14,6 +14,7 @@ import {
 } from '@heroicons/react/24/outline';
 import { StarIcon as StarIconSolid } from '@heroicons/react/24/solid';
 import MCDOLogo from '../../../Images/mcdologs.jpg';
+import { Tilt3DCard } from '../../Components/Public/Scroll3D';
 
 const categories = ['All', 'Seminar', 'Training', 'Meeting', 'Registration', 'Event', 'Other'];
 const statuses = ['All', 'Active', 'Inactive', 'Expired'];
@@ -61,7 +62,7 @@ function GenerateQrContent({ initialData = [] }) {
     const stats = useMemo(() => [
         { title: 'Total QR Codes', value: data.length, icon: QrCodeIcon, color: 'text-blue-600 bg-blue-50 dark:bg-blue-500/10' },
         { title: 'Active QR Codes', value: data.filter(qr => qr.status === 'Active').length, icon: CheckCircleIcon, color: 'text-emerald-600 bg-emerald-50 dark:bg-emerald-500/10' },
-        { title: 'Total QR Scans', value: data.reduce((acc, qr) => acc + (Number(qr.scans) || 0), 0).toLocaleString(), icon: ChartBarIcon, color: 'text-violet-600 bg-violet-50 dark:bg-violet-500/10' },
+        { title: 'Total QR Scans', value: data.reduce((acc, qr) => acc + (Number(qr.scans) || 0), 0).toLocaleString(), icon: ChartBarIcon, color: 'text-indigo-600 bg-indigo-50 dark:bg-indigo-500/10' },
         { title: 'Total Feedback', value: data.reduce((acc, qr) => acc + (Number(qr.feedback) || 0), 0).toLocaleString(), icon: ChatBubbleLeftRightIcon, color: 'text-amber-600 bg-amber-50 dark:bg-amber-500/10' }
     ], [data]);
     
@@ -188,9 +189,12 @@ function GenerateQrContent({ initialData = [] }) {
         ctx.fillStyle = '#ffffff';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-        // Header blue bar
-        ctx.fillStyle = '#1e3a8a';
+        // Header Imperial Jade bar
+        ctx.fillStyle = '#073528';
         ctx.fillRect(0, 0, canvas.width, 90);
+        // Brass hairline divider
+        ctx.fillStyle = '#cba232';
+        ctx.fillRect(0, 90, canvas.width, 4);
 
         ctx.fillStyle = '#ffffff';
         ctx.font = 'bold 22px sans-serif';
@@ -213,16 +217,16 @@ function GenerateQrContent({ initialData = [] }) {
         qrImage.onload = () => {
             ctx.drawImage(qrImage, 100, 110, 400, 400);
 
-            ctx.fillStyle = '#1e293b';
+            ctx.fillStyle = '#16130f';
             ctx.font = 'bold 20px sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText(qr.name.substring(0, 35), canvas.width / 2, 550);
 
-            ctx.fillStyle = '#64748b';
+            ctx.fillStyle = '#6e6353';
             ctx.font = '14px monospace';
             ctx.fillText(`ID: ${qr.token || qr.id}`, canvas.width / 2, 580);
 
-            ctx.fillStyle = '#3b82f6';
+            ctx.fillStyle = '#0f6b4e';
             ctx.font = '12px sans-serif';
             ctx.fillText('Municipal Cooperative Development Office', canvas.width / 2, 610);
 
@@ -242,8 +246,9 @@ function GenerateQrContent({ initialData = [] }) {
         <>
             <div className="p-6 max-w-[1600px] mx-auto space-y-6">
                 {/* Header */}
-                <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 bg-gradient-to-r from-blue-900 to-blue-700 p-8 rounded-3xl text-white shadow-xl relative overflow-hidden">
-                    <div className="absolute top-0 right-0 w-64 h-64 bg-red-500/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+                <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 bg-gradient-to-br from-blue-950 via-blue-800 to-slate-900 border border-indigo-400/25 p-8 rounded-3xl text-white shadow-2xl relative overflow-hidden">
+                    <div className="absolute top-0 left-0 right-0 h-[3px]" style={{ background: 'linear-gradient(90deg, #3ea681, #cba232, #dd7b3c)' }} />
+                    <div className="absolute top-0 right-0 w-64 h-64 bg-red-500/25 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
                     <div className="relative z-10">
                         <h1 className="text-3xl font-bold mb-2">QR Code Management</h1>
                         <p className="text-blue-100 max-w-xl">
@@ -259,15 +264,17 @@ function GenerateQrContent({ initialData = [] }) {
                 {/* Stats */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     {stats.map((stat, i) => (
-                        <div key={i} className="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-center justify-between hover:shadow-md transition-shadow">
+                        <Tilt3DCard key={i} maxTilt={6}>
+                        <div className="dashboard-card h-full flex items-center justify-between">
                             <div>
                                 <p className="text-sm font-medium text-slate-500 dark:text-slate-400 mb-1">{stat.title}</p>
-                                <p className="text-3xl font-bold text-slate-800 dark:text-white">{stat.value}</p>
+                                <p className="font-outfit text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">{stat.value}</p>
                             </div>
-                            <div className={`p-4 rounded-xl ${stat.color}`}>
+                            <div className={`p-4 rounded-xl border border-slate-200/50 dark:border-slate-700/50 ${stat.color}`}>
                                 <stat.icon className="w-7 h-7" />
                             </div>
                         </div>
+                        </Tilt3DCard>
                     ))}
                 </div>
 

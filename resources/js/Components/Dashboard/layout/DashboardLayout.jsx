@@ -2,6 +2,7 @@ import Sidebar from './Sidebar';
 import Header from './Header';
 import { ToastProvider } from '../ui/Toast';
 import { DashboardSkeleton } from '../ui/LoadingSkeleton';
+import { Scroll3DCanvas, ScrollProgress3D } from '../../Public/Scroll3D';
 import { useMediaQuery } from '../../../hooks/useMediaQuery';
 
 export default function DashboardLayout({
@@ -28,7 +29,9 @@ export default function DashboardLayout({
 
     return (
         <ToastProvider>
-            <div className="min-h-screen bg-slate-100 dark:bg-[#070a12] text-slate-900 dark:text-slate-100 transition-colors duration-200">
+            <div className="min-h-screen relative overflow-x-clip bg-slate-100 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+                <ScrollProgress3D showCompass={false} />
+                <Scroll3DCanvas variant="dashboard" />
                 <Sidebar
                     collapsed={sidebarCollapsed}
                     onToggle={onSidebarToggle}
@@ -37,7 +40,7 @@ export default function DashboardLayout({
                 />
 
                 <div
-                    className={`flex flex-col min-h-screen transition-all duration-300 ease-in-out ${isDesktop ? (sidebarCollapsed ? 'lg:ml-[72px]' : 'lg:ml-[280px]') : ''}`}
+                    className={`relative z-10 flex flex-col min-h-screen transition-all duration-300 ease-in-out ${isDesktop ? (sidebarCollapsed ? 'lg:ml-[72px]' : 'lg:ml-[280px]') : ''}`}
                 >
                     <Header
                         isDark={isDark}
@@ -45,7 +48,7 @@ export default function DashboardLayout({
                         onMobileMenuOpen={onMobileOpen}
                         onLogout={onLogout}
                     />
-                    <main className="flex-1 p-4 md:p-8 overflow-y-auto" id="main-content" role="main">
+                    <main className="flex-1 p-4 md:p-8" id="main-content" role="main">
                         {children}
                     </main>
                 </div>

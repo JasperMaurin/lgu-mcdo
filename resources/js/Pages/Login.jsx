@@ -9,6 +9,7 @@ import {
 } from '@heroicons/react/24/outline';
 import mcdoLogo from '../../Images/mcdologs.jpg';
 import coopBg from '../../Images/Coop.jpg';
+import { Scroll3DCanvas, Tilt3DCard } from '../Components/Public/Scroll3D';
 
 const initialRegistration = { name: '', email: '', contact: '', municipality: 'Opol', barangay: '', organization: '', userType: 'Farmer', password: '', confirmation: '', terms: false };
 
@@ -25,7 +26,7 @@ function Field({ icon: Icon, label, error, children }) {
     );
 }
 
-const input = 'w-full rounded-xl border border-slate-200 bg-white py-3 pl-11 pr-4 text-sm outline-none transition placeholder:text-slate-400 focus:border-blue-600 focus:ring-4 focus:ring-blue-100 dark:border-slate-700 dark:bg-[#111827] dark:focus:ring-blue-500/15';
+const input = 'w-full rounded-xl border border-slate-200 bg-white/90 py-3 pl-11 pr-4 text-sm outline-none transition placeholder:text-slate-400 focus:border-blue-600 focus:ring-4 focus:ring-blue-100 dark:border-slate-700 dark:bg-slate-900 dark:focus:ring-blue-500/15';
 
 export default function Login() {
     const [mode, setMode] = useState('login');
@@ -198,13 +199,14 @@ export default function Login() {
     const strength = register.password.length >= 12 ? 'Strong' : register.password.length >= 8 ? 'Good' : 'Use 8+ characters';
 
     return (
-        <main className="min-h-screen bg-slate-100 text-slate-900">
+        <main className="min-h-screen bg-slate-50 text-slate-900 relative overflow-x-clip">
             <div className="grid min-h-screen lg:grid-cols-[1.1fr_.9fr]">
                 <section className="relative hidden overflow-hidden bg-cover bg-center p-10 text-white lg:flex lg:flex-col" style={{ backgroundImage: `url(${coopBg})` }}>
-                    <div className="absolute inset-0 bg-gradient-to-br from-blue-950/90 via-blue-800/80 to-red-900/75" />
-                    <div className="absolute inset-0 opacity-20 [background-image:radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]" />
-                    <motion.div animate={{ y: [0, -18, 0], x: [0, 12, 0] }} transition={{ repeat: Infinity, duration: 8 }} className="absolute -left-24 top-24 h-72 w-72 rounded-full bg-red-500/30 blur-3xl" />
-                    <motion.div animate={{ y: [0, 24, 0], x: [0, -18, 0] }} transition={{ repeat: Infinity, duration: 10 }} className="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-cyan-300/20 blur-3xl" />
+                    <div className="absolute inset-0 bg-gradient-to-br from-blue-950/95 via-blue-900/86 to-red-950/82" />
+                    <div className="absolute inset-0 opacity-20 [background-image:radial-gradient(#e8d49c_1px,transparent_1px)] [background-size:26px_26px]" />
+                    <Scroll3DCanvas variant="login" className="!absolute !inset-0" />
+                    <motion.div animate={{ y: [0, -18, 0], x: [0, 12, 0] }} transition={{ repeat: Infinity, duration: 8 }} className="absolute -left-24 top-24 h-72 w-72 rounded-full bg-red-500/25 blur-3xl" />
+                    <motion.div animate={{ y: [0, 24, 0], x: [0, -18, 0] }} transition={{ repeat: Infinity, duration: 10 }} className="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-indigo-400/20 blur-3xl" />
                     <header className="relative flex items-center gap-3">
                         <span className="rounded-2xl bg-white/15 p-2.5 ring-1 ring-white/25">
                             <img src={mcdoLogo} className="h-10 w-10 object-contain" alt="MCDO Opol logo" />
@@ -317,7 +319,9 @@ export default function Login() {
                                 <span>Official LGU Portal</span>
                             </div>
                         </div>
-                        <div className="rounded-3xl border border-white/60 bg-white/80 p-6 shadow-2xl shadow-blue-950/10 backdrop-blur-xl sm:p-8">
+                        <Tilt3DCard maxTilt={3.5}>
+                        <div className="rounded-3xl border border-slate-200/80 bg-white/88 p-6 shadow-2xl shadow-blue-950/15 backdrop-blur-xl sm:p-8 relative overflow-hidden">
+                            <div className="absolute top-0 left-0 right-0 h-[3.5px]" style={{ background: 'linear-gradient(90deg, #0f6b4e, #cba232, #b04d16)' }} />
                             <div className="flex rounded-xl bg-slate-100 p-1">
                                 <button onClick={() => { setMode('login'); setNotice(''); setTokenStep(false); setVerifiedBanner(''); }} className={`flex-1 rounded-lg py-2.5 text-sm font-bold ${mode === 'login' ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-500'}`}>Sign in</button>
                                 <button onClick={() => { setMode('register'); setNotice(''); setTokenStep(false); setVerifiedBanner(''); }} className={`flex-1 rounded-lg py-2.5 text-sm font-bold ${mode === 'register' ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-500'}`}>Create account</button>
@@ -481,6 +485,7 @@ export default function Login() {
                                 </p>
                             )}
                         </div>
+                        </Tilt3DCard>
                         <p className="mt-5 text-center text-xs text-slate-400">Secure government service portal</p>
                     </motion.div>
                 </section>
@@ -491,7 +496,7 @@ export default function Login() {
 
 function AuthButton({ loading, disabled, label }) {
     return (
-        <button disabled={loading || disabled} className="w-full rounded-xl bg-gradient-to-r from-blue-700 to-blue-600 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-700/25 transition hover:-translate-y-0.5 hover:from-blue-600 hover:to-blue-500 active:translate-y-0 disabled:opacity-50">
+        <button disabled={loading || disabled} className="btn-shimmer w-full rounded-xl bg-gradient-to-r from-blue-800 via-blue-600 to-blue-700 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-900/25 transition hover:from-blue-700 hover:to-blue-600 active:translate-y-0 disabled:opacity-50">
             {loading ? <span className="inline-flex items-center gap-2"><i className="h-4 w-4 animate-spin rounded-full border-2 border-white/30 border-t-white" />Please wait…</span> : label}
         </button>
     );

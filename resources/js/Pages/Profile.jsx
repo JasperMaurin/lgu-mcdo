@@ -198,8 +198,9 @@ export default function Profile() {
             >
                 <div className="mx-auto max-w-5xl space-y-6">
                     {/* Header Banner */}
-                    <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-800 via-slate-900 to-blue-900 p-6 sm:p-8 text-white shadow-xl">
-                        <div className="absolute -right-12 -top-12 h-60 w-60 rounded-full bg-red-600/20 blur-3xl" />
+                    <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-blue-950 via-slate-900 to-blue-900 border border-indigo-400/25 p-6 sm:p-8 text-white shadow-2xl">
+                        <div className="absolute top-0 left-0 right-0 h-[3px]" style={{ background: 'linear-gradient(90deg, #3ea681, #cba232, #dd7b3c)' }} />
+                        <div className="absolute -right-12 -top-12 h-60 w-60 rounded-full bg-red-500/25 blur-3xl" />
                         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                             <div className="flex items-center gap-4">
                                 <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500 to-blue-600 flex items-center justify-center text-white text-2xl font-bold shadow-lg ring-4 ring-white/10">

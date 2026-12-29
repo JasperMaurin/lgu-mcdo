@@ -25,6 +25,7 @@ import {
     ACHIEVEMENTS_METRICS,
 } from '../../data/achievementsData';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
+import { Tilt3DCard } from './Scroll3D';
 
 export default function AchievementsShowcase({
     initialCategory = 'all',
@@ -251,11 +252,12 @@ export default function AchievementsShowcase({
                         <motion.article
                             key={achievement.id}
                             id={achievement.id}
-                            initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: '-50px' }}
-                            transition={{ duration: 0.4, delay: index * 0.1 }}
-                            className="public-card public-card-accent overflow-hidden shadow-sm hover:shadow-md"
+                            initial={reducedMotion ? false : { opacity: 0, y: 24, rotateX: 8, scale: 0.98 }}
+                            whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
+                            viewport={{ once: true, margin: '-40px' }}
+                            transition={{ duration: 0.55, delay: Math.min(index * 0.05, 0.2), ease: [0.22, 1, 0.36, 1] }}
+                            style={{ transformOrigin: '50% 0%', transformStyle: 'preserve-3d' }}
+                            className="public-card public-card-accent overflow-hidden shadow-md hover:shadow-xl corner-ornament"
                             data-accent={achievement.accent}
                         >
                             {/* Card Header Strip */}
@@ -395,10 +397,11 @@ export default function AchievementsShowcase({
 
                                 {/* Right Side: Dynamic Photo Gallery Grid */}
                                 <div className="lg:col-span-5 flex flex-col gap-3">
-                                    {/* Cover / Featured Image */}
+                                    {/* Cover / Featured Image with interactive 3D depth */}
+                                    <Tilt3DCard maxTilt={5}>
                                     <div
                                         onClick={() => openLightbox(achievement.gallery, 0, achievement.title)}
-                                        className="group relative aspect-[16/10] rounded-2xl overflow-hidden cursor-pointer border border-slate-200 dark:border-slate-800 shadow-sm bg-slate-900"
+                                        className="group relative aspect-[16/10] rounded-2xl overflow-hidden cursor-pointer border border-slate-200 dark:border-slate-800 shadow-lg bg-slate-900"
                                     >
                                         <img
                                             src={achievement.coverImage}
@@ -429,6 +432,7 @@ export default function AchievementsShowcase({
                                             </span>
                                         </div>
                                     </div>
+                                    </Tilt3DCard>
 
                                     {/* Thumbnail Strip (Remaining Photos) */}
                                     <div className="grid grid-cols-4 gap-2">
